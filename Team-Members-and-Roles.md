@@ -7,10 +7,10 @@ Kalvar Seemen
 ...
 
 Marvin Maran
-* ???
+* _???_
 ...
 
 Martin Reinsalu
-* **Main communicator with the customer**
-* _???_
+* _Main communicator with the customer_
+ _???_
 ...
