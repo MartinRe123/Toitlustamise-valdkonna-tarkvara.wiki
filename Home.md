@@ -1,8 +1,8 @@
 **Project deadlines**
 * 1st iteration (19 September)
-* 1st iteration (10 October)
-* 1st iteration (7 November)
-* 1st iteration (5 December)
+* 2nd iteration (10 October)
+* 3rd iteration (7 November)
+* 4th iteration (5 December)
 
 **Other deadlines**
 * Intermediate Demo Day (19 October)
@@ -13,3 +13,6 @@
 
 **Our Team**
 * [**Team Members and Roles**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/Team-Members-and-Roles)
+
+**Customer Meetings**
+* Reports
