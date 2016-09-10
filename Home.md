@@ -1,1 +1,14 @@
+**Project deadlines**
+* 1st iteration (19 September)
+* 1st iteration (10 October)
+* 1st iteration (7 November)
+* 1st iteration (5 December)
+
+**Other deadlines**
+* Intermediate Demo Day (19 October)
+* Select a project to peer-review (12 November)
+* Peer reviews due (21 November)
+* Peer-review responses due (5 December)
+* Final Demo Day (14 December)
+
 [**Our team**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/Team-Members-and-Roles)
