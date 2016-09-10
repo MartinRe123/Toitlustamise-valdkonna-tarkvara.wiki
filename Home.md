@@ -11,4 +11,5 @@
 * Peer-review responses due (5 December)
 * Final Demo Day (14 December)
 
-[**Our team**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/Team-Members-and-Roles)
+**Our Team**
+* [**Team Members and Roles**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/Team-Members-and-Roles)
