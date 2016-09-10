@@ -12,7 +12,7 @@
 * Final Demo Day (14 December)
 
 **Customer**
-* [**Meetings and Communication with the Customer**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/Customer-Meetings-and-Communication)
+* [**Meetings and Communication with the Customer**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Customer-Meetings-and-Communication)
 
 **Our Team**
 * [**Team Members and Roles**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Team-Members-and-Roles)
