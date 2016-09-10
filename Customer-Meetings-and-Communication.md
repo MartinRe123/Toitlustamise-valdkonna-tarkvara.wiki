@@ -17,7 +17,7 @@
 * Introducing current problems and activities
 * Why the software is needed?
 * Who will use the software?
-* Customer's expectations
+* Customer's expectations of the project
 * Questions about our team and upcoming deadlines
 
 **Conclusion** 
