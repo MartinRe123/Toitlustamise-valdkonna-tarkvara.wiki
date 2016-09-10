@@ -1,4 +1,4 @@
-# 1st Communication by E-mail
+# 1st Communication by E-mail (09.09.16)
 
 Participants: Customer, Martin
 
@@ -7,7 +7,7 @@ Time: 15:27
 **Conclusion**
 *Received detailed list of requirements
 
-# 1st meeting
+# 1st meeting (05.09.16)
 
 Participants: Customer, Customer's colleague, Martin
 
