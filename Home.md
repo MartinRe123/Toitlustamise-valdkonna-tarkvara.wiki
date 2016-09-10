@@ -15,4 +15,4 @@
 * [**Team Members and Roles**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/Team-Members-and-Roles)
 
 **Customer**
-* [Meetings and Communication with the Customer] ()
+* [**Meetings and Communication with the Customer**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/Customer-Meetings-and-Communication)
