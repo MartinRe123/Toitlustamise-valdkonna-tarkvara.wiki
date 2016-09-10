@@ -2,15 +2,15 @@
 * ???
 ...
 
-* Kalvar Seemen
-1. ???
+2. Kalvar Seemen
+* ???
 ...
 
-* Marvin Maran
-1. ???
+3. Marvin Maran
+* ???
 ...
 
-* Martin Reinsalu
-1. Main communicator with the customer
-2. ???
+4. Martin Reinsalu
+* Main communicator with the customer
+* ???
 ...
