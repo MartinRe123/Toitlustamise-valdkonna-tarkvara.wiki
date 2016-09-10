@@ -14,5 +14,5 @@
 **Our Team**
 * [**Team Members and Roles**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/Team-Members-and-Roles)
 
-**Customer Meetings**
-* Reports
+**Customer**
+* [Meetings and Communication with the Customer] ()
