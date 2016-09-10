@@ -1,16 +1,16 @@
-1 Kauri Raba
+Kauri Raba
+_* ???_
+_..._
+
+Kalvar Seemen
 * ???
 ...
 
-2. Kalvar Seemen
+Marvin Maran
 * ???
 ...
 
-3. Marvin Maran
-* ???
-...
-
-4. Martin Reinsalu
+Martin Reinsalu
 * Main communicator with the customer
 * ???
 ...
