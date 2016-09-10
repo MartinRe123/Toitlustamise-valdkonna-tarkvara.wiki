@@ -12,5 +12,5 @@ Marvin Maran
 
 Martin Reinsalu
 * _Main communicator with the customer_
-* _???_
+* _General developing_
 ...
