@@ -1,8 +1,8 @@
 **Project deadlines**
-* 1st iteration (19 September)
-* 2nd iteration (10 October)
-* 3rd iteration (7 November)
-* 4th iteration (5 December)
+* [1st iteration] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/1st-iteration)(19 September)
+* [2nd iteration] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/2nd-iteration)(10 October)
+* [3rd iteration] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/3rd-iteration) (7 November)
+* [4th iteration] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/4th-iteration)(5 December)
 
 **Other deadlines**
 * Intermediate Demo Day (19 October)
