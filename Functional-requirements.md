@@ -3,12 +3,12 @@
 
 1. The user should be able to create menus 
    1. The menu should have the following columns: 
-   * Food product names (it's possible to add multiple lines)
-   * Drink product names (it's possible to add multiple lines) 
-   * Quantity of certain products 
-   * Weight of certain products 
-   * Calories of certain products
-   * Target group names by the hospital's section for who a certain menu is created
+      * Food product names (it's possible to add multiple lines)
+      * Drink product names (it's possible to add multiple lines) 
+      * Quantity of certain products 
+      * Weight of certain products 
+      * Calories of certain products
+      * Target group names by the hospital's section for who a certain menu is created
 
 1. The user should be able to create special diet menus
    1. The menu's view should be adjusted by primary goods and calories
