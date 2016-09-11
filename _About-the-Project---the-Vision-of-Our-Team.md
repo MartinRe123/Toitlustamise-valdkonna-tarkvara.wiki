@@ -1,0 +1,9 @@
+Toitlustamise valdkonna tarkvara is a web application, which will simplify the work at AS Valga Haigla by cutting down the usage of paper and making the whole catering process faster and easier.
+
+There are plenty of problems, which the hospital has to face off, before the uncompleted application. All the menus of patients must be printed out on paper, so that the persons at the hospitals's kitchen could to their job. The hospital wants to keep all the menus, so we can imagine all the paper they have to deal with. There need to be done several calculations for the menus and right now the workers are doing that on paper and pen. Also, it's quite complicated to contact with the kitchen or a certain hospital section, when an unexpected problem occurs.
+
+Our team's vision is to create a web application, which is easy to use for all different and possible users (administrator, kitchen worker, a certain hospital section workers) - no paper work, creating fast new menus, automatic calculation for the products and if needed, a simple communication through the web application is possible.
+
+For the application visual side our aim is simplicity. There should be just one dropdown menu, a chat option window, button to start creating a menu (basic tools for creating the menu), button to addcomments/notifications and a button to save the menu. We can't totally exclude that during the work process something more for the visual side is needed (an extra dropdown menu, some button(s) or something else to make the process more easier).
+
+All the above problems and expectations are clarified by communicating with the Customer.
