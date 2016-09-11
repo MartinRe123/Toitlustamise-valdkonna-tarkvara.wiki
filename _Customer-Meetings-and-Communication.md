@@ -7,7 +7,7 @@
 **Conclusion**
 * Received detailed list of requirements
 
-# 1st meeting (05.09.16)
+# 1st Meeting (05.09.16)
 
 **Participants:** Customer, Customer's colleague, Martin
 
