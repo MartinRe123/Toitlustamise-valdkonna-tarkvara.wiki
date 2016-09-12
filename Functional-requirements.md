@@ -1,6 +1,6 @@
-1. The user should be able to read the Instruction page, which describes the usage options of the application.
+1. The user should be able to read the About page, which describes the usage options of the application.
 
-   [Use Case 1 - Reading the Instruction page] ()
+   [Use Case 1 - Reading the About page] ()
 
 1. The user should be able to create menus 
    1. The menu should have the following columns: 
