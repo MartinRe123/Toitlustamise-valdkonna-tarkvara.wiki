@@ -2,3 +2,4 @@
 * [Our vision of the project] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_About-the-Project)
 * [Meetings and communication with the Customer] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Customer-meetings-and-communication)
 * [Functional requirements] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/Functional-requirements)
+* [Project plan (in the process)] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/Project-plan)
