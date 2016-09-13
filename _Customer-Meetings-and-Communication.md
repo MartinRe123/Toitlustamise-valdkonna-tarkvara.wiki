@@ -5,7 +5,7 @@
 **Time:** 15:27
 
 **Conclusion**
-* Received detailed list of requirements
+* Received detailed list of requirements from the Customer
 
 # 1st Meeting (05.09.16)
 
