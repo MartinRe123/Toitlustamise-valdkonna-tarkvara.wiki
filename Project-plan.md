@@ -1,11 +1,24 @@
 ## Roles in project
-* Martin
-* Kauri
-* Marvin
-* Kalvar
+* **Martin**
+   * Main communicator with the customer
+   * General developing
+* **Kauri**
+   * ...
+   * ...
+* **Marvin**
+   * ...
+   * ...
+* **Kalvar**
+   * ...
+   * ...
 
-## Communication means. 
-You have agreed both among yourselves and with the customer how and when and via which channels you are going to communicate.
+## Communication means
+We have agreed both among ourselves and with the customer how and when and via which channels we are going to communicate.
+
+* We (mainly Martin who is the main communicator with the costumer) will meet our costumer a few times before iterations.
+* We communicate via email with the costumer, also we have costumers phone number for urgent cases.
+* Our team uses Facebook Messenger chat and Google docs for online communication.
+* The team will have meetings when there is a need for it.
 
 ## Work process. 
 You have understood how you are going to work together and have explained this to me. I understand at minimum:
