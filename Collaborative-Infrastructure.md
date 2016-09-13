@@ -11,16 +11,16 @@ There is a trace of links between the tasks in issue tracker and code in VCS. Th
 Github [Wiki](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki) is in use. 
 
 The requirements are entered in the Wiki. 
-[Functional requirements](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/Functional-requirements)
-[Non-functional requirements](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/Non-functional-requirements)
+* [Functional requirements](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/Functional-requirements)
+* [Non-functional requirements](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/Non-functional-requirements)
 
 At least two of the functional requirements are detailed in the selected format (use case, specification,wireframes, ...).
 
 Links between detailed requirements and tasks in issue tracker are present. 
-[Githu Issue Tracker](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues)
+* [Github Issue Tracker](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues)
 
 The minutes of at least the first meeting with the customer are in the Wiki.
-[Customer Meetings and Communication](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Customer-Meetings-and-Communication)
+* [Customer Meetings and Communication](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Customer-Meetings-and-Communication)
 
 The mentor is be able to access the "wiki" in read-only mode.
 
