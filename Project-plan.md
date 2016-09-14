@@ -3,8 +3,8 @@
    * Main communicator with the customer
    * General developing
 * **Kauri**
-   * back-end developer
-   * ...
+   * Back-end developer
+   * Database design and implementation
 * **Marvin**
    * ...
    * ...
