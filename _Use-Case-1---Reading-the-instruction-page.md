@@ -11,4 +11,4 @@
 2. User clicks the label "About"
 3. A window opens, where the user can read the usage options of the application
 
-**Related issue:** [Create an About page] ()
+**Related issue:** [Create an About page] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/1)
