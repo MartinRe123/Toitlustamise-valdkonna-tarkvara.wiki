@@ -1,5 +1,5 @@
 ## VCS
-VCS is in use. 
+Github VCS is in use. 
 
 The repository is created with the basic project structure in it - meaning you have thought through how you structure your code, libraries, documentation, etc you are about to keep in the VCS. (**CodeIgniter? and Github releases and tag system?**)
 
