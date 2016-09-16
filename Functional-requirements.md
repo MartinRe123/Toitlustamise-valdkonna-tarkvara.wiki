@@ -9,6 +9,11 @@
 
    [Use Case 1 - Reading the About page] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-1---Reading-the-instruction-page)
 
+* Item 1
+* Item 2
+  * Item 2a
+  * Item 2b
+
 1. The user should be able to create menus 
    1. The menu should have the following columns: 
       * Food product names (it's possible to add multiple lines)
