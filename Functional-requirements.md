@@ -4,7 +4,18 @@
       * Creating an account (Admin's account is created by default - password chosen by the Admin): 
         * Admin creating ac account for a Hospital Section Worker 
         * Admin creating ac account for a Kitchen Worker
-      * Step by step logging in guide for different users
+      * Step by step logging in guide for different users (5-6 sentences estimated)
+      * "Options of the buttons" guide
+        * Admin button with short description
+        * "Create a menu" button
+        * "All menus" button with short description
+        * "Reports" button
+        * "Chat" button
+        * About button with short description
+      * "Creating a menu" detailed description (includes "Saving a menu" description _ the saving option is seen only by being on the " Creating a menu" page and previously the user has clicked "Create a menu"
+      * "Reports" detailed description
+      * "Using the chat" detailed description
+      * Possible exceptions/errors and finding the solution
 
    [Use Case 1 - Reading the About page] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-1---Reading-the-instruction-page)
 
