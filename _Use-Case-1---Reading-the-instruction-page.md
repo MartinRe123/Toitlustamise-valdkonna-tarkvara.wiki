@@ -8,8 +8,7 @@
 
 **Success scenario:** 
 
-1. User clicks the dropdown menu "Help" 
-2. User clicks the label "About"
-3. A window opens, where the user can read the usage options of the application
+1. User clicks the button "About" on the left side of the main page
+2. A window opens, where the user can read the usage options of the application
 
 **Related issue:** [Create an About page] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/1)
