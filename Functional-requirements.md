@@ -1,15 +1,19 @@
+1. Set the applictaions's domain name as https://toit.valgahaigla.ee/
+   
+   [Use Case 1 - domain name] ()
+
 1. The user (Admin, Kitchen worker or Hospital Section worker) should be able to log in to the application
    * The user identifies himself/herself, by selecting either Admin, Kitchen worker or Hospital Section worker
    * The password will be entered to the Password field
    * The user name will be entered to the User Name field
    
-   [Use Case 1 - creating the log in page] ()
+   [Use Case 2 - creating the log in page] ()
 
 1. The user Admin should be able to create accounts for Kitchen workers and Hospital Section workers
    * The admin should be able to click the button "Register" and then enter the new user name and password
    * The account's user name contains only letters and numbers and the password must be at leas 8 characters long
 
-   [Use Case 2 - creating the registration option to the log in page] ()   
+   [Use Case 3 - creating the registration option to the log in page] ()   
 
 1. The user should be able to read the "About" page, which describes the usage options of the application.
    1. The "About" page contains the following information (and with the following order):
@@ -30,7 +34,7 @@
       * "Using the chat" detailed description
       * Possible exceptions/errors and finding the solution
 
-   [Use Case 3 - Reading the About page] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-1---Reading-the-instruction-page)
+   [Use Case 4 - Reading the About page] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-1---Reading-the-instruction-page)
 
 1. The user is able to use the Chat option
    * The chat windows has two sections (compared as 1:5):
@@ -38,7 +42,7 @@
       * smaller field, where the message will be typed
    * The chat window size is compared with the apllication's page size as 1:10
 
-   [Use Case 5 - Using the Chat option] ()
+   [Use Case 6 - Using the Chat option] ()
 
 1. The user should be able to create menus 
    1. The menu should have the following columns: 
