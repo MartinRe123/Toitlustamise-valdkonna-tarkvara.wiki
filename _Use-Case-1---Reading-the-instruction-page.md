@@ -1,4 +1,5 @@
 **Functional requirements covered:**
+
 1. The user should be able to read the About page, which describes the usage options of the application.
 
 **Primary actor:** application's user
