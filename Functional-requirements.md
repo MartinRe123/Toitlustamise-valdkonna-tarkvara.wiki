@@ -1,4 +1,4 @@
-1. The user should be able to read the About page, which describes the usage options of the application.
+1. The user should be able to read the "About" page, which describes the usage options of the application.
 
    [Use Case 1 - Reading the About page] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-1---Reading-the-instruction-page)
 
