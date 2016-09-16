@@ -1,4 +1,9 @@
 1. The user should be able to read the "About" page, which describes the usage options of the application.
+   1. The "About" page contains the following information (and with the following order):
+      * 4-5 sentences long description, who and for what reasons have created the application 
+      * Creating an account (Admin's account is created by default - possword chosen by the Admin)
+         *admin for a hospital section worker and admin for a 
+      * Step by step logging in guide for different users
 
    [Use Case 1 - Reading the About page] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-1---Reading-the-instruction-page)
 
