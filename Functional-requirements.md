@@ -3,7 +3,7 @@
       * 4-5 sentences long description, who and for what reasons have created the application 
       * Creating an account (Admin's account is created by default - password chosen by the Admin): 
          
-**Admin creating ac account for a Hospital Section Worker
+** Admin creating ac account for a Hospital Section Worker
          2) Admin creating ac account for a Kitchen Worker
       * Step by step logging in guide for different users
 
