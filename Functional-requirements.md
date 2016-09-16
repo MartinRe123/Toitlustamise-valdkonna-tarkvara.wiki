@@ -1,4 +1,4 @@
-1. 1. The user should be able to read the "About" page, which describes the usage options of the application.
+1. The user should be able to read the "About" page, which describes the usage options of the application.
    1. The "About" page contains the following information (and with the following order):
       * 4-5 sentences long description, who and for what reasons have created the application 
       * Creating an account (Admin's account is created by default - password chosen by the Admin): 
