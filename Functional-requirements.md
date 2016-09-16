@@ -32,6 +32,14 @@
 
    [Use Case 3 - Reading the About page] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-1---Reading-the-instruction-page)
 
+1. The user is able to use the Chat option
+   * The chat windows has two sections (compared as 1:5):
+      * larger field, where the sent and received messages are shown
+      * smaller field, where the message will be typed
+   * The chat window size is compared with the apllication's page size as 1:10
+
+   [Use Case 5 - Using the Chat option] ()
+
 1. The user should be able to create menus 
    1. The menu should have the following columns: 
       * Food product names (it's possible to add multiple lines)
