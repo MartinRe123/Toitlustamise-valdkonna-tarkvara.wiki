@@ -1,5 +1,5 @@
 1. The user (Admin, Kitchen worker or Hospital Section worker) should be able to log in to the application
-* The user identifies himself/herself, by selecting either Admin, Kitchen worker or Hospital Section worker
+   * The user identifies himself/herself, by selecting either Admin, Kitchen worker or Hospital Section worker
 * The password will be entered to the Password field
 * The user name will be entered to the User Name field
    
