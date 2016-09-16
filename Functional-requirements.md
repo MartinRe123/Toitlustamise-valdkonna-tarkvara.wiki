@@ -1,28 +1,23 @@
 1. The user should be able to read the "About" page, which describes the usage options of the application.
    1. The "About" page contains the following information (and with the following order):
-      * 4-5 sentences long description, who and for what reasons have created the application 
+      * A 4-5 sentences long introduction - who and for what reasons have created the application 
       * Creating an account (Admin's account is created by default - password chosen by the Admin): 
-        * Admin creating ac account for a Hospital Section Worker 
-        * Admin creating ac account for a Kitchen Worker
+        * Admin creating an account for a Hospital Section Worker 
+        * Admin creating an account for a Kitchen Worker
       * Step by step logging in guide for different users (5-6 sentences estimated)
-      * "Options of the buttons" guide
-        * Admin button with short description
+      * "Options of the buttons" guide (each one has a short description next to it)
+        * Admin button 
         * "Create a menu" button
-        * "All menus" button with short description
+        * "All menus" button 
         * "Reports" button
         * "Chat" button
-        * About button with short description
+        * About button 
       * "Creating a menu" detailed description (includes "Saving a menu" description _ the saving option is seen only by being on the " Creating a menu" page and previously the user has clicked "Create a menu"
       * "Reports" detailed description
       * "Using the chat" detailed description
       * Possible exceptions/errors and finding the solution
 
    [Use Case 1 - Reading the About page] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-1---Reading-the-instruction-page)
-
-* Item 1
-* Item 2
-  * Item 2a
-  * Item 2b
 
 1. The user should be able to create menus 
    1. The menu should have the following columns: 
