@@ -1,3 +1,16 @@
+1. The user (Admin, Kitchen worker or Hospital Section worker) should be able to log in to the application
+   * The user identifies himself/herself, by selecting either Admin, Kitchen worker or Hospital Section worker
+   * The password will be entered to the Password field
+   * The user name will be entered to the User Name field
+   
+   [Use Case 1 - creating the log in page] ()
+
+1. The user Admin should be able to create accounts for Kitchen workers and Hospital Section workers
+   * The admin should be able to click the button "Register" and then enter the new user name and password
+   * The account's user name contains only letters and numbers and the password must be at leas 8 characters long
+
+   [Use Case 2 - creating the registration option to the log in page] ()   
+
 1. The user should be able to read the "About" page, which describes the usage options of the application.
    1. The "About" page contains the following information (and with the following order):
       * A 4-5 sentences long introduction - who and for what reasons have created the application 
@@ -17,7 +30,7 @@
       * "Using the chat" detailed description
       * Possible exceptions/errors and finding the solution
 
-   [Use Case 1 - Reading the About page] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-1---Reading-the-instruction-page)
+   [Use Case 3 - Reading the About page] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-1---Reading-the-instruction-page)
 
 1. The user should be able to create menus 
    1. The menu should have the following columns: 
