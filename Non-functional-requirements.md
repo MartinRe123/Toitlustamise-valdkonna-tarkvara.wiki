@@ -10,3 +10,5 @@
 
 * The application should have 100% of the functionalities with different window sizes. We will test the application on mobile, tablet and with different page resolutions.
 
+* All the pages on the application should load faster than 3 seconds. We will use https://tools.pingdom.com using the Stockholm location to test the speed.
+
