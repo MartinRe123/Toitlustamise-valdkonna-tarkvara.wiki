@@ -50,10 +50,26 @@
       * Supper (the name of the supper served)
    1. The user doesn't have to enter the names of days, they are already typed in the table as default
    
-   [Use Case 2 - Creating a Menu] ()
+   [**Use Case 5 - creating a Menu**] ()
 
 1. **The user should be able to add detailed components to a certain meal (breakfast, lunch, supper) according to a certain day**
    * There should be two columns: name (the component's name) and amount (by grams only, otherwise and exception will be thrown)
    * The user can type multiple lines of components
    * The application will calculate the whole amount of components and adisplay the number at the end of the components list 
-   * The calculated sum should also be sent to the rport page (functionality number 7)
+   * The calculated sum should also be sent to the report page (functionality number ???)
+
+   [**Use Case 5 - adding components to the Menu**] ()
+
+1. The application should get the number of patients from [ESTER] () for calculating the whole amount of meals of a certain day
+   * The application processes through all the patients data from ESTER and if the patient is marked at the hospital today (the date of the today's day matches) then a patient will be counted as +1 to the menu page first section
+     * Next the application processes the ESTER's data to find out what kind of meal the patient needs:
+       * If the patient is male and no  special needs, then +1 to "TAVA M" box
+       * If the patient is female and no special needs, then +1 to "Tava N" box
+       * If the patient is male and has special needs, then +1 to one of the following according to ESTER's data:
+         * "SUHKRU V M" - String "suhkruvaba" at ESTER's data
+         * "PÜR M" - String "püreeritud" at ESTER's data 
+         * "2800 CAL" - String "2800 kalorit" at ESTER's data
+       * If the patient is female and has special needs, then +1 to one of the following according to ESTER's data:
+         * "SUHKRU V N" - String "suhkruvaba" at ESTER's data
+         * "PÜR N" - String "püreeritud" at ESTER's data 
+         * "2800 CAL" - String "2800 kalorit" at ESTER's data
