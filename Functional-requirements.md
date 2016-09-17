@@ -48,10 +48,12 @@
       * Breakfast (the name of the breakfast served)
       * Lunch (the name of the lunch served)
       * Supper (the name of the supper served)
-   1. The user doesn't have to enter the names of days, they ara already typed in the table as defaul
-   
-      
-      
+   1. The user doesn't have to enter the names of days, they are already typed in the table as default
    
    [Use Case 2 - Creating a Menu] ()
 
+1. **The user should be able to add detailed components to a certain meal (breakfast, lunch, supper) according to a certain day**
+   * There should be two columns: name (the component's name) and amount (by grams only, otherwise and exception will be thrown)
+   * The user can type multiple lines of components
+   * The application will calculate the whole amount of components and adisplay the number at the end of the components list 
+   * The calculated sum should also be sent to the rport page (functionality number 7)
