@@ -52,24 +52,3 @@
    
    [Use Case 2 - Creating a Menu] ()
 
-1. The user should be able to create special diet menus
-   1. The menu's view should be adjusted by primary goods and calories
-
-   [Use Case - Creating a Diet Menu] ()
-
-1. The user should be able to add comments near to the created menu
-   1. a
-      1. b
-1. The user is able to see notification when a patient has.....
-
-1. It is possible to create an user 
-   There should be three different user types
-      * Administrator - has overwiev of the whole application
-      * A person who is responsible of a certain hospital section - makes the menu
-      * Kitchen worker - sees the menu with all the quantities to prepare the meal
-
-   [Use Case - Registering an User] ()
-
-1. The application should have a chat option
-
-   [Use Case - Chat Window] ()
