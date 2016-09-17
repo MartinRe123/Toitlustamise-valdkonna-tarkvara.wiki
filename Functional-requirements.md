@@ -49,6 +49,7 @@
       * Lunch (the name of the lunch served)
       * Supper (the name of the supper served)
    1. The user doesn't have to enter the names of days, they are already typed in the table as default
+   1. At the bottom of the menu's table the user chooses the starting date of the menu and the end date
    
    [**Use Case 5 - creating a Menu**] ()
 
@@ -73,3 +74,7 @@
          * "SUHKRU V N" - String "suhkruvaba" at ESTER's data
          * "PÜR N" - String "püreeritud" at ESTER's data 
          * "2800 CAL" - String "2800 kalorit" at ESTER's data
+
+1. The user should be able to see daily reports 
+   * The reports sorted by the hospital sections:
+     *
