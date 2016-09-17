@@ -58,7 +58,7 @@
    * The application will calculate the whole amount of components and adisplay the number at the end of the components list 
    * The calculated sum should also be sent to the report page (functionality number ???)
 
-   [**Use Case 5 - adding components to the Menu**] ()
+   [**Use Case 6 - adding components to the Menu meals**] ()
 
 1. The application should get the number of patients from [ESTER] () for calculating the whole amount of meals of a certain day
    * The application processes through all the patients data from ESTER and if the patient is marked at the hospital today (the date of the today's day matches) then a patient will be counted as +1 to the menu page first section
