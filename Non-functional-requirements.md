@@ -15,3 +15,5 @@
 * Chat messages should be received in less than 10 seconds. Meaning that if user A sends a message then user B should receive the message in less than 10 seconds. We will test it using 2 users and checking how long it takes for the message to arrive.
 
 * Application should be running 24/7. We will check if the uptime is close to 100%.
+
+* Application should have atleast 75 Google pagespeed rating (https://developers.google.com/speed/). We will check that each page has atleast 75 rating.
