@@ -7,7 +7,7 @@
    * The password will be entered to the Password field
    * The user name will be entered to the User Name field
    
-   [Use Case 2 - creating the log in page] ()
+   [Use Case 2 - creating the log in page (also known as the main page)] ()
 
 1. The user Admin should be able to create accounts for Kitchen workers and Hospital Section workers
    * The admin should be able to click the button "Register" and then enter the new user name and password
