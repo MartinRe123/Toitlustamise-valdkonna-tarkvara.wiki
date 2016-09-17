@@ -39,7 +39,7 @@
       * smaller field, where the message will be typed
    * The chat window size is compared with the apllication's page size as 1:10
 
-   [Use Case 4 - Using the Chat option] ()
+   ** [Use Case 4 - using the Chat option] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-4-~-using-the-Chat-option)
 
 1. The user should be able to create menus 
    1. The menu should have the following columns: 
