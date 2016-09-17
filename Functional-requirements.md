@@ -10,7 +10,7 @@
    * The admin should be able to click the button "Register" and then enter the new user name and password
    * The account's user name contains only letters and numbers and the password must be at leas 8 characters long
 
-   [**Use Case 2 - creating the registration option to the log in page**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-2-~-creating-registration-option-to-the-main-page)   
+   [**Use Case 2 - registering an account**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-2-~-creating-registration-option-to-the-main-page)   
 
 1. **The user should be able to read the "About" page, which describes the usage options of the application**
    1. The "About" page contains the following information (and with the following order):
