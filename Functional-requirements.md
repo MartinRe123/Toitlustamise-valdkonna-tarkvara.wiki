@@ -13,7 +13,7 @@
      * let's the user (user has to be presented physically during the password changing process), who has forgotten the password, enter a new password  
      * clicks the button "Kinnita" to confirm the changes
 
-     [**Use case 2 - changing password**] ()
+   [**Use case 2 - changing password**] ()
 
 
 1. **The user Admin should be able to create accounts for Kitchen workers and Hospital Section workers**
