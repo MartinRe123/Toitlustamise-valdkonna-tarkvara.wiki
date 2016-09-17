@@ -6,7 +6,7 @@
    * Back-end developer
    * Database design and implementation
 * **Marvin**
-   * ...
+   * Front-end developer
    * ...
 * **Kalvar**
    * Back-end developer
@@ -27,14 +27,13 @@ We understood how we are going to work together.
 
 2. We are determined that the customer is accepting our solution proposal by direct feedback.
 
-3. The accepted solution is going to build by....
+3. The accepted solution is going to build by using Scrum.
 
-* who assigns the tasks
-* who is going to implement it
-* will the tests be written
-* will code be reviewed
-* who is going to verify
-* who is doing the validation, etc
+* Every team member are permitted to assign tasks.
+* The tasks are implemented by an assignee. The assignee is the creator of an issue. If the task is very capacious then it must be resolved by all the membes of the development team.
+* Tests will be written. Coordinated by the head tester of the project.
+* Code will be reviewed before every iteration deadline.
+* Verification and validation is responsibility for all members of the project.
 
 4. We consider something ready to be published to the customer for review when all the requirements of the feature/functionality is done and working properly.
 
