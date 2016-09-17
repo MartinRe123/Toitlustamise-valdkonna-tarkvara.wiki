@@ -7,10 +7,9 @@
    * Database design and implementation
 * **Marvin**
    * Front-end developer
-   * ...
+   * Testing
 * **Kalvar**
    * Back-end developer
-   * ...
 
 ## Communication means
 We have agreed both among ourselves and with the customer how and when and via which channels we are going to communicate.
