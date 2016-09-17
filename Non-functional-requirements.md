@@ -4,7 +4,7 @@
    * Microsoft Edge
    * Safari
    * Internet Explorer
-We will use the browsers and make sure that 100% of functionality remains with all of them.
+ We will use the browsers and make sure that 100% of functionality remains with all of them.
 
 2. The application should have 100% of the functionalities with different window sizes. We will test the application on mobile, tablet and with different page resolutions.
 
