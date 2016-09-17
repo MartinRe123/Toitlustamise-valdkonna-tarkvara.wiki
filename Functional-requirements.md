@@ -41,7 +41,7 @@
 
    [**Use Case 4 - using the Chat option**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-4-~-using-the-Chat-option)
 
-1. **The user should be able to create menus **
+1. **The user should be able to create menus**
    1. The menu should be a 8x4 table (8 rows, 4 columns)
    1. The menu should have the following columns: 
       * Day (Monday to Sunday)
