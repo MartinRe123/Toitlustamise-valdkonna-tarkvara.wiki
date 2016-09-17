@@ -1,10 +1,20 @@
 1. **The user (Admin, Kitchen worker or Hospital Section worker) should be able to log in to the application**
    * The domain name of the application should be https://toit.valgahaigla.ee/
    * The user identifies himself/herself, by selecting either Admin, Kitchen worker or Hospital Section worker
-   * The password will be entered to the Password field
-   * The user name will be entered to the User Name field
+   * The username will be entered to the "Kasutajanimi"field
+   * The password will be entered to the "Parool" field
    
    [**Use Case 1 - logging in to the application**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-1-~-logging-in-to-the-application)
+
+1. **The user should be able to restore their password if it had been forgotton or got lost for some reason**
+   * The user needs to enter their e-mail so that a notification will be sent to the user Admin
+   * Admin (being logged in) goes to the "Unustasin parooli" page and makes the following steps with the following order:
+     * enters to the "Kasutajanimi" field the username of the user, who has forgotten it
+     * let's the user (user has to be presented physically during the password changing process), who has forgotten the password, enter a new password  
+     * clicks the button "Kinnita" to confirm the changes
+
+     [**Use case 2 - changing password**] ()
+
 
 1. **The user Admin should be able to create accounts for Kitchen workers and Hospital Section workers**
    * The admin should be able to click the button "Register" and then enter the new user name and password
