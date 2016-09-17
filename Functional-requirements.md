@@ -48,6 +48,8 @@
       * Breakfast (the name of the breakfast served)
       * Lunch (the name of the lunch served)
       * Supper (the name of the supper served)
+   1. The user doesn't have to enter the names of days, they ara already typed in the table as defaul
+   
       
       
    
