@@ -6,7 +6,7 @@
    
    [**Use Case 1 - logging in to the application**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-1-~-logging-in-to-the-application)
 
-1. **The user should be able to restore their password if it had been forgotton or got lost for some reason**
+1. **The user should be able to restore their password if it has been forgotten or got lost for some reason**
    * The user needs to enter their e-mail so that a notification will be sent to the user Admin
    * Admin (being logged in) goes to the "Unustasin parooli" page and makes the following steps with the following order:
      * enters to the "Kasutajanimi" field the username of the user, who has forgotten it
