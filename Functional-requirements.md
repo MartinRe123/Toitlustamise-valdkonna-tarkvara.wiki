@@ -4,7 +4,7 @@
    * The password will be entered to the Password field
    * The user name will be entered to the User Name field
    
-   [**Use Case 1 - logging in to the application**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-1-~-creating-the-main-page)
+   [**Use Case 1 - logging in to the application**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-1-~-logging-in-to-the-application)
 
 1. **The user Admin should be able to create accounts for Kitchen workers and Hospital Section workers**
    * The admin should be able to click the button "Register" and then enter the new user name and password
