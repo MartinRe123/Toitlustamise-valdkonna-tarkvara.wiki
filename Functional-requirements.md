@@ -42,13 +42,14 @@
    [**Use Case 4 - using the Chat option**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-4-~-using-the-Chat-option)
 
 1. The user should be able to create menus 
+   1. The menu should be a 8x4 table (8 rows, 4 columns)
    1. The menu should have the following columns: 
-      * Food product names (it's possible to add multiple lines)
-      * Drink product names (it's possible to add multiple lines) 
-      * Quantity of certain products 
-      * Weight of certain products 
-      * Calories of certain products
-      * Target group names by the hospital's section for who a certain menu is created
+      * Day (Monday to Sunday)
+      * Breakfast (the name of the breakfast served)
+      * Lunch (the name of the lunch served)
+      * Supper (the name of the supper served)
+      
+      
    
    [Use Case 2 - Creating a Menu] ()
 
