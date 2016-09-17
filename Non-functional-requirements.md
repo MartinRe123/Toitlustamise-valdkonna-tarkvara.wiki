@@ -10,6 +10,6 @@
 
 * The application should have 100% of the functionalities with different window sizes. We will test the application on mobile, tablet and with different page resolutions.
 
-* All the pages on the application should load faster than 3 seconds. We will use https://tools.pingdom.com using the Stockholm location to test the speed.
+* All the pages on the application should load faster than 3 seconds. We will use https://tools.pingdom.com using the Stockholm location to test the speed for each page.
 
 * Chat messages should be received in less than 10 seconds. Meaning that if user A sends a message then user B should receive the message in less than 10 seconds. We will test it using 2 users and checking how long it takes for the message to arrive.
