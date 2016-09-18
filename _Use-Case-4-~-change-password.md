@@ -8,11 +8,17 @@
 
 **Success scenario:** 
 
-1. The user clicks the button "Logi sisse"
-2. The user enters their username and password
-3. The user clicks the button "Muuda parooli"
-4. The user enters to the field "Praegune parool" the current password 
-5. The user enters to the field "Uus parool" the new password (at least 8 characters long)
-6. The user clicks the button "Kinnita" to confirm changes
+1. The user clicks the button "Muuda parooli".
+2. The user enters to the field "Praegune parool" the current password 
+3. The user enters to the field "Uus parool" the new password (at least 8 characters long)
+4. The user enters his/her password again to the "Uus parool uuesti" field.
+5. The user clicks the button "Kinnita" to confirm changes
+
+**Alternative scenario(s)**
+
+***a) Inserted old password is wrong / field "Uus parool uuesti" field does not contain same password as "Uus parool" field***
+1. The user inserts wrong password to the "Password"/"Uus parool uuesti" field.
+2. System detects that the "Password"/"Uus parool uuesti" field contains wrong password.
+3. System notifies the user.
 
 **Related issue:** [Create a password changing option] ()
