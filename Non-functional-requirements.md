@@ -17,3 +17,5 @@
 * Application should be running 24/7. We will check if the uptime is close to 100%.
 
 * Application should have atleast 75 Google pagespeed rating (https://developers.google.com/speed/). We will check that each page has atleast 75 rating.
+
+* If user resets password then the user should receive an e-mail about it in less than 1 minute. We will check it by restoring password and checking how long does it take for e-mail to arrive.
