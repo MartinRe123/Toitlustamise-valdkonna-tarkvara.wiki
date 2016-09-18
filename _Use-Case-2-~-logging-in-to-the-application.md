@@ -1,6 +1,6 @@
 **Functional requirements covered:**
 
-   - 1. The user (Admin, Kitchen worker or Hospital Section worker) should be able to log in to the application
+   - 2. The user (Admin, Kitchen worker or Hospital Section worker) should be able to log in to the application
 
 **Primary actor:** application's user (Admin, Kitchen worker or Hospital Section worker)
 
