@@ -1,6 +1,6 @@
 **Internet connection is required for all the use cases.**
  
-* [Use case 1] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-1-~-creating-the-main-page)
+* [Use case 1] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-1-~-creating-registration-option-to-the-main-page)
 * [Use case 2] ()
 * [Use case 3] ()
 * [Use case 4] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-2-~-creating-registration-option-to-the-main-page)
