@@ -1,6 +1,6 @@
 **Functional requirements covered:**
 
-   4. The user should be able to change password
+   - 4. The user should be able to change password
 
 **Primary actor:** application's user - Admin, Kitchen worker or Hospital Section worker
 
