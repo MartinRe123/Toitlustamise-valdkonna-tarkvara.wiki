@@ -17,10 +17,12 @@
 **Alternative scenario(s):**
 
 ***a) Mistake in password confirmation***
+
 1. Administrator enters different passwords to the "Parool" and "Parool uuesti" fields.
 2. System detects that the passwords are different and displays a notification.
 
 ***b) Username already in use***
+
 1. System detects that entered username is already in use.
 2. System displays a notification to Administrator.
 
