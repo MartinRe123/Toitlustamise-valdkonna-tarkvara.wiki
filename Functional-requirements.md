@@ -24,7 +24,7 @@
    * The user needs to enter the current password and a new password
    * For submitting the changes, the button "Kinnita" needs to be clicked
 
-   [**Use case 4 - change password**] () 
+   [**Use case 4 - change password**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-4-~-change-password) 
 
 1. **The user should be able to read the "About" page, which describes the usage options of the application**
    1. The "About" page contains the following information (and with the following order):
