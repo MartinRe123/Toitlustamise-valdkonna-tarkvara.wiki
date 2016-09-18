@@ -1,6 +1,7 @@
 1. **The user Admin should be able to create accounts for Kitchen workers and Hospital Section workers**
    * The admin should be able to click the button "Loo kasutaja" and then enter the new username and password
    * The username contains only letters and numbers and the password must be at leas 8 characters long
+   * The password should be entered twice
 
    [**Use Case 1 - registering an account**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-1-~-registering-an-account)   
 
