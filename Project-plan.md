@@ -82,11 +82,5 @@ You have created the list of all tasks you currently foresee need to be delivere
 * [Getting information from ESTER](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/29)
 * [Writing tests for account procedures](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/30)
 * [Writing tests for procedures with menus ](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/31)
-
-
-
-
-Tasks are planned into iterations or given priorities, assigned to person responsible and contain initial estimation about the amount of work involved. The descriptions of the tasks in the project plan is understandable.
-
-At least tasks deliverable during the second iterations must be detailed in project plan. Further iterations might not be clear enough to break them down to tasks according to your current knowledge about requirements.
-
+* [All functionalities are covered with tests](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/32)
+* [Final web design](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/35)
