@@ -9,3 +9,7 @@
 * [Use case 7] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-7-~-using-the-Chat-option)
 * [Use case 8] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-8-~-creating-kitchen-menus)
 * [Use case 9] ()
+* [Use case 10] ()
+* [Use case 11] ()
+* [Use case 12] ()
+* [Use case 12] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-8-~-creating-hospital-section-menus)
