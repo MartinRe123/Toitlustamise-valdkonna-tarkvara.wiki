@@ -1,14 +1,14 @@
 Kauri Raba
-* _???_
-...
+* _Back-end developer_
+* _Database design and implementation_
 
 Kalvar Seemen
-* _???_
-...
+* _Back-end developer_
+* _Testing_
 
 Marvin Maran
-* _???_
-...
+* _Front-end developer_
+* _Testing_
 
 Martin Reinsalu
 * _Main communicator with the customer_
