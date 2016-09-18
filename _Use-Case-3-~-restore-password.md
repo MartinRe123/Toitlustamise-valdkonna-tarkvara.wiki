@@ -17,4 +17,12 @@
 7. The user enters their username to the "Kasutajanimi" field and the new password to the "Parool" field 
 8. The user has logged in successfully
 
+**Alternative scenario(s)**
+
+***a) Entering wrong e-mail address***
+
+1. User enters an e-mail address.
+2. System detects that the e-mail is not used in registration before.
+3. System displays a message to the user.
+
 **Related issue:** [Creating a password restoring option] ()
