@@ -1,6 +1,6 @@
 .**Functional requirements covered:**
 
-   - 2. User should be able to chat with other users.
+   - 7.  The user is able to use the Chat option
 
 **Primary actor:** application's user (Admin, Kitchen worker, Hospital section worker)
 
@@ -15,4 +15,4 @@
 5. User clicks "saada" button to send the message.
 
 
-**Related issue:** [Create a log in page] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/2)
+**Related issue:** 
