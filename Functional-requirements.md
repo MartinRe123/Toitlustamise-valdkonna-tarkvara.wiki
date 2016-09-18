@@ -15,7 +15,7 @@
    
    [**Use Case 2 - logging in to the application**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-2-~-logging-in-to-the-application)
 
-   [**View**] ()
+   [**View**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_View-~-logging-in-page)
 
 1. **The user should be able to restore password if it has been forgotten or got lost for some reason**
    * The user should be able to: 
