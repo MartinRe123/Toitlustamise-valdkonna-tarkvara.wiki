@@ -33,7 +33,7 @@
    * The possibility of changing langauge is everywhere (from log in page to the main work process pages)
    * By clicking the a certain language button, all possible names in the application will be changed to the chosen language
 
-   [**Use case 5 - choosing language**] ()
+   [**Use case 5 - choosing language**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-5-~-choosing-language)
 
 1. **The user should be able to read the "About" page, which describes the usage options of the application**
    1. The "About" page contains the following information (and with the following order):
