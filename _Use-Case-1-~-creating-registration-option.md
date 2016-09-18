@@ -1,16 +1,27 @@
 .**Functional requirements covered:**
 
-1. The user Admin should be able to create accounts for Kitchen workers and Hospital Section workers
+1. The user "Admin" should be able to create accounts for Kitchen workers and Hospital Section workers
 
 **Primary actor:** application's user - Admin
 
-**Preconditions:** the user has logged in and is on the main page of the application
+**Preconditions:** the user "Admin" has logged in and is on the "Loo uus kasutaja" page of the application
 
 **Success scenario:** 
 
-1. User clicks the button "Loo kasutaja" 
-2. User enters to the "Kasutajanimi" field a username (only letters and number, no other symbols)
-3. User enters to the "Parool" field a password (at least 8 characters long)
-4. User clicks the button "Kinnita"
+1. Administrator enters to the "Kasutajanimi" field a username (only letters and number, no other symbols)
+2. Administrator enters to the "Parool" field a password (at least 8 characters long)
+3. Administrator enters password again to the "Parool uuesti" field.
+4. Administrator clicks the button "Kinnita".
+5. System creates a new account with given information.
+
+**Alternative scenario(s):**
+***a) Mistake in password confirmation***
+1. Administrator enters different passwords to the "Parool" and "Parool uuesti" fields.
+2. System detects that the passwords are different and displays a notification.
+
+***b) Username already in use***
+1. System detects that entered username is already in use.
+2. System displays a notification to Administrator.
+
 
 **Related issue:** [Create an account registering possibilty by the user Admin] ()
