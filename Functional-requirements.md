@@ -1,10 +1,16 @@
+1. **The user Admin should be able to create accounts for Kitchen workers and Hospital Section workers**
+   * The admin should be able to click the button "Register" and then enter the new user name and password
+   * The account's user name contains only letters and numbers and the password must be at leas 8 characters long
+
+   [**Use Case 1 - registering an account**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-2-~-creating-registration-option-to-the-main-page)   
+
 1. **The user (Admin, Kitchen worker or Hospital Section worker) should be able to log in to the application**
    * The domain name of the application should be https://toit.valgahaigla.ee/
    * The user identifies himself/herself, by selecting either Admin, Kitchen worker or Hospital Section worker
    * The username will be entered to the "Kasutajanimi"field
    * The password will be entered to the "Parool" field
    
-   [**Use Case 1 - logging in to the application**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-1-~-logging-in-to-the-application)
+   [**Use Case 2 - logging in to the application**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-1-~-logging-in-to-the-application)
 
 1. **The user should be able to restore password if it has been forgotten or got lost for some reason**
    * The user should be able to: 
@@ -12,19 +18,13 @@
      * enter their e-mail to the "E-mail" field
    * The application should send an e-mail with a randomly generated new password
 
-   [**Use case 2 - restore password**] ()
+   [**Use case 3 - restore password**] ()
 
 1. **The user should be a able to change password**
    * The user needs to enter the current password and a new password
    * For submitting the changes, the button "Kinnita" needs to be clicked
 
-   [**Use case 3 - change password**] () 
-
-1. **The user Admin should be able to create accounts for Kitchen workers and Hospital Section workers**
-   * The admin should be able to click the button "Register" and then enter the new user name and password
-   * The account's user name contains only letters and numbers and the password must be at leas 8 characters long
-
-   [**Use Case 2 - registering an account**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-2-~-creating-registration-option-to-the-main-page)   
+   [**Use case 4 - change password**] () 
 
 1. **The user should be able to read the "About" page, which describes the usage options of the application**
    1. The "About" page contains the following information (and with the following order):
