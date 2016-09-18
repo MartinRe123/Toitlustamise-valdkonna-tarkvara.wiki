@@ -5,7 +5,7 @@
 
    [**Use Case 1 - registering an account**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-1-~-registering-an-account)   
 
-   [**View - creating an account**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_View-~-creating-an-account)
+   [**View**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_View-~-creating-an-account)
 
 1. **The user (Admin, Kitchen worker or Hospital Section worker) should be able to log in to the application**
    * The domain name of the application should be https://toit.valgahaigla.ee/
@@ -15,7 +15,7 @@
    
    [**Use Case 2 - logging in to the application**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-2-~-logging-in-to-the-application)
 
-   [**View - logging in**] ()
+   [**View**] ()
 
 1. **The user should be able to restore password if it has been forgotten or got lost for some reason**
    * The user should be able to: 
@@ -25,7 +25,7 @@
 
    [**Use case 3 - restore password**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-3-~-restore-password)
 
-   [**View - restore password**] ()
+   [**View**] ()
 
 1. **The user should be a able to change password**
    * The user needs to enter the current password and a new password
@@ -33,7 +33,7 @@
 
    [**Use case 4 - change password**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-4-~-change-password) 
 
-   [**View - change password**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_View-~changing-password-page)
+   [**View**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_View-~changing-password-page)
 
 1. **The user should be able to choose between three different languages**
    * The possible languages are Estonian, English and Russian
@@ -59,7 +59,7 @@
 
    [**Use Case 6 - reading the About page**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-6-~-reading-the-About-page)
 
-   [**View - "Abi" page**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_View-~-help-page)
+   [**View**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_View-~-help-page)
 
 1. **The user is able to use the Chat option**
    * The chat windows has two sections (compared as 1:5):
@@ -69,7 +69,7 @@
 
    [**Use Case 7 - using the Chat option**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-7-~-using-the-Chat-option)
 
-   [**View - chat window**] ()
+   [**View**] ()
 
 1. **Kitchen worker should be able to create kitchen menus**
    1. The menus should contain info about the foods that are served in kitchen at specific days. 
