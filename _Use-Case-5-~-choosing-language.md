@@ -11,4 +11,8 @@
 1. The user clicks one of the language butoons located at the upper right section of the screen
 2. Every word (including the words on buttons) changes to the chosen language one 
 
+**Alternative scenario(s):**
+
+***a)
+
 **Related issue:** [Create a language changing option] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/15)
