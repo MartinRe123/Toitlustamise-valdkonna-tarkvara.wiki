@@ -32,4 +32,4 @@
 1. System detects that username does not contain only letters and numbers and/or password is less than 8 characters long/and or e-mail address is not in correct format.
 2. System displays a notification to Administrator.
 
-**Related issue:** [Create an account registering possibilty by the user Admin] ()
+**Related issue:** [Create an account registering possibilty by the user Admin] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/12)
