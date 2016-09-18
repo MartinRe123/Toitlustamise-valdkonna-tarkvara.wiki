@@ -26,6 +26,15 @@
 
    [**Use case 4 - change password**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-4-~-change-password) 
 
+1. **The user should be able to choose between three different languages**
+   * The possible languages are Estonian, English and Russian
+   * Every language is a button which has the country's flag colors on it
+   * The buttons are located at the upper right of the screen
+   * The possibility of changing langauge is everywhere (from log in page to the main work process pages)
+   * By clicking the a certain language button, all possible names in the application will be changed to the chosen language
+
+   [**Use case 5 - choosing language**] ()
+
 1. **The user should be able to read the "About" page, which describes the usage options of the application**
    1. The "About" page contains the following information (and with the following order):
       * A 4-5 sentences long introduction - who and for what reasons have created the application 
