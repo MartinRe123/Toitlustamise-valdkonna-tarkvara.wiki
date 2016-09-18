@@ -4,6 +4,8 @@
 
    [**Use Case 1 - registering an account**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-1-~-creating-registration-option)   
 
+   [**View - creating an account**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_View-~-creating-an-account)
+
 1. **The user (Admin, Kitchen worker or Hospital Section worker) should be able to log in to the application**
    * The domain name of the application should be https://toit.valgahaigla.ee/
    * The user identifies himself/herself, by selecting either Admin, Kitchen worker or Hospital Section worker
