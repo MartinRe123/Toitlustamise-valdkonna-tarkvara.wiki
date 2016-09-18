@@ -4,6 +4,6 @@ There are plenty of problems, which the hospital has to face off, before the unc
 
 Our team's vision is to create a web application, which is easy to use for all different and possible users (administrator, kitchen worker, a certain hospital section workers) - no paper work, creating fast new menus, automatic calculation for the products and if needed, a simple communication through the web application is possible as well.
 
-For the application visual side our aim is simplicity. There should be just one dropdown menu, a chat option window, button to start creating a menu (basic tools for creating the menu), button to add comments/notifications and a button to save the menu. We can't totally exclude that during the work process something more for the visual side is needed (an extra dropdown menu, some button(s) or something else to make the process more easier).
+For the application visual side our aim is simplicity. There should be just simple log-in, registering, forgot password, change password buttons (text on the buttons included). A chat option window, button to start creating a menu (basic tools for creating the menu), button to add comments/notifications, button to see reports and a button to save (archieve) the menu. We can't totally exclude that during the work process something more for the visual side is needed (an extra dropdown menu, some button(s) or something else to make the process more easier).
 
 All the above problems and expectations are clarified by communicating with the Customer.
