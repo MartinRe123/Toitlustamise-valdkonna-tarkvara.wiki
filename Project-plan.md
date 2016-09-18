@@ -10,6 +10,7 @@
    * Testing
 * **Kalvar**
    * Back-end developer
+   * Testing
 
 ## Communication means
 We have agreed both among ourselves and with the customer how and when and via which channels we are going to communicate.
