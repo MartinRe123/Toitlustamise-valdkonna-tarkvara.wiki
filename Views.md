@@ -1,4 +1,4 @@
-* [Main page] (https://photos.google.com/search/_tra_/photo/AF1QipNsfmSdMljoQUy2Z1jJH_tHHcqjnd6cjhMRN6vY)
+* [Main page] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_View-~-Main-page)
 * [Changing password page] (https://photos.google.com/search/_tra_/photo/AF1QipOyWPShZH_xy4fqwMl8Gx0_I9mwlZPbt5aaTzU4)
 * [Reports page] (https://photos.google.com/search/_tra_/photo/AF1QipM0L16VssICrk6MiagEvvlOS9JUPvCUirz-gKEX)
 * [Archive page] (https://photos.google.com/search/_tra_/photo/AF1QipPt7d1G0d93SCTNhDePvOfSkt7kSLoROYeU1Jf8)
