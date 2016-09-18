@@ -54,7 +54,7 @@
       * "Using the chat" detailed description
       * Possible exceptions/errors and finding the solution
 
-   [**Use Case 6 - reading the About page**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-1-~-reading-the-About-page)
+   [**Use Case 6 - reading the About page**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-6-~-reading-the-About-page)
 
 1. **The user is able to use the Chat option**
    * The chat windows has two sections (compared as 1:5):
