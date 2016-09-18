@@ -27,7 +27,7 @@
 
    [**Use case 3 - restore password**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-3-~-restore-password)
 
-   [**View**] ()
+   [**View**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_View-~-forgot-password)
 
 1. **The user should be a able to change password**
    * The user needs to enter the current password and a new password
