@@ -32,7 +32,7 @@
 
    [**Use case 4 - change password**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-4-~-change-password) 
 
-   [**View - change password**] ()
+   [**View - change password**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_View-~changing-password-page)
 
 1. **The user should be able to choose between three different languages**
    * The possible languages are Estonian, English and Russian
