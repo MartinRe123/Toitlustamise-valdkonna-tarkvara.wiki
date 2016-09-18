@@ -1,1 +1,1 @@
-.
+Project description can be found [here] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_About-the-Project)
