@@ -14,6 +14,8 @@
    
    [**Use Case 2 - logging in to the application**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-2-~-logging-in-to-the-application)
 
+   [**View - logging in**] ()
+
 1. **The user should be able to restore password if it has been forgotten or got lost for some reason**
    * The user should be able to: 
      * click "Unustasin parooli" button to be able to enter their e-mail
@@ -22,11 +24,15 @@
 
    [**Use case 3 - restore password**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-3-~-restore-password)
 
+   [**View - restore password**] ()
+
 1. **The user should be a able to change password**
    * The user needs to enter the current password and a new password
    * For submitting the changes, the button "Kinnita" needs to be clicked
 
    [**Use case 4 - change password**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-4-~-change-password) 
+
+   [**View - change password**] ()
 
 1. **The user should be able to choose between three different languages**
    * The possible languages are Estonian, English and Russian
@@ -36,6 +42,8 @@
    * By clicking the a certain language button, all possible names in the application will be changed to the chosen language
 
    [**Use case 5 - choosing language**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-5-~-choosing-language)
+
+   [**View - choosing language**] ()
 
 1. **The user should be able to read the "About" page, which describes the usage options of the application**
    1. The "About" page contains the following information (and with the following order):
@@ -58,6 +66,8 @@
 
    [**Use Case 6 - reading the About page**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-6-~-reading-the-About-page)
 
+   [**View - "Abi" page**] ()
+
 1. **The user is able to use the Chat option**
    * The chat windows has two sections (compared as 1:5):
       * larger field, where the sent and received messages are shown
@@ -65,6 +75,8 @@
    * The chat window size is compared with the apllication's page size as 1:10
 
    [**Use Case 7 - using the Chat option**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-7-~-using-the-Chat-option)
+
+   [**View - chat window**] ()
 
 1. **The user should be able to create menus**
    1. The menu should be a 8x4 table (8 rows, 4 columns)
