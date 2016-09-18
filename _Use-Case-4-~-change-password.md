@@ -17,6 +17,7 @@
 **Alternative scenario(s)**
 
 ***a) Inserted old password is wrong / field "Uus parool uuesti" field does not contain same password as "Uus parool" field***
+
 1. The user inserts wrong password to the "Password"/"Uus parool uuesti" field.
 2. System detects that the "Password"/"Uus parool uuesti" field contains wrong password.
 3. System notifies the user.
