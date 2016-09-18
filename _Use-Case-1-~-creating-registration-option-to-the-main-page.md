@@ -9,7 +9,7 @@
 **Success scenario:** 
 
 1. User clicks the button "Loo kasutaja" 
-2. User enters to the "Kasutajanimi" field a username
+2. User enters to the "Kasutajanimi" field a username (only letters and number, no other symbols)
 3. User enters to the "Parool" field a password (at least 8 characters long)
 4. User clicks the button "Kinnita"
 
