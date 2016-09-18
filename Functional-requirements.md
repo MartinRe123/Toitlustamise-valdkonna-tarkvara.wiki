@@ -6,15 +6,19 @@
    
    [**Use Case 1 - logging in to the application**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-1-~-logging-in-to-the-application)
 
-1. **The user should be able to restore their password if it has been forgotten or got lost for some reason**
-   * The user needs to enter their e-mail so that a notification will be sent to the user Admin
-   * Admin (being logged in) goes to the "Unustasin parooli" page and makes the following steps with the following order:
-     * enters to the "Kasutajanimi" field the username of the user, who has forgotten it
-     * let's the user (user has to be presented physically during the password changing process), who has forgotten the password, enter a new password  
-     * clicks the button "Kinnita" to confirm the changes
+1. **The user should be able to restore password if it has been forgotten or got lost for some reason**
+   * The user should be able to: 
+     * click "Unustasin parooli" button to be able to enter their e-mail
+     * enter their e-mail to the "E-mail" field
+   * The application should send an e-mail with a randomly generated new password
 
-   [**Use case 2 - changing password**] ()
+   [**Use case 2 - restore password**] ()
 
+1. **The user should be a able to change password**
+   * The user needs to enter the current password and a new password
+   * For submitting the changes, the button "Kinnita" needs to be clicked
+
+   [**Use case 3 - change password**] () 
 
 1. **The user Admin should be able to create accounts for Kitchen workers and Hospital Section workers**
    * The admin should be able to click the button "Register" and then enter the new user name and password
