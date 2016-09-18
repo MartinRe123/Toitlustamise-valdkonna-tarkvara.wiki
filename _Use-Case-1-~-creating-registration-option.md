@@ -15,6 +15,7 @@
 5. System creates a new account with given information.
 
 **Alternative scenario(s):**
+
 ***a) Mistake in password confirmation***
 1. Administrator enters different passwords to the "Parool" and "Parool uuesti" fields.
 2. System detects that the passwords are different and displays a notification.
