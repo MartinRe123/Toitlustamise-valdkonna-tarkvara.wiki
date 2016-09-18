@@ -44,8 +44,34 @@ We understood how we are going to work together.
 ## Scope
 You have created the list of all tasks you currently foresee need to be delivered in order to complete the project. 
 
+##1st Iteration##
+* Our vision of the project
+* Project plan
+* Functional requirements
+* Non-functional requirements
+* Collaborative infrastructure (VCS, Wiki)
+* Issue tracker
+* Costumer meetings and communication documentation
+* Use cases
+* Setting up test-server
+
+##2nd Iteration##
+* [Creating login system](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/2)
+* [Creating About page](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/1)
+* [Multilanguage support](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/15)
+* [Creating registration system](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/12)
+* [Creating password recovery system](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/13)
+* [Creating a password changing option](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/14)
+* 
+
+##3rd and 4th Iteration##
+* Implementing the chat
+* Writing tests
+
+
+
+
 Tasks are planned into iterations or given priorities, assigned to person responsible and contain initial estimation about the amount of work involved. The descriptions of the tasks in the project plan is understandable.
 
 At least tasks deliverable during the second iterations must be detailed in project plan. Further iterations might not be clear enough to break them down to tasks according to your current knowledge about requirements.
 
-The tasks in the second iteration are defined at the proper level of granularity (90% of tasks take less than 16 hours, no task is larger than 40 hours).
