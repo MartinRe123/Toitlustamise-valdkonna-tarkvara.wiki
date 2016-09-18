@@ -2,7 +2,7 @@
    * The admin should be able to click the button "Loo kasutaja" and then enter the new username and password
    * The username contains only letters and numbers and the password must be at leas 8 characters long
 
-   [**Use Case 1 - registering an account**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-1-~-creating-registration-option-to-the-main-page)   
+   [**Use Case 1 - registering an account**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-1-~-creating-registration-option)   
 
 1. **The user (Admin, Kitchen worker or Hospital Section worker) should be able to log in to the application**
    * The domain name of the application should be https://toit.valgahaigla.ee/
