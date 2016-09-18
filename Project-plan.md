@@ -42,7 +42,7 @@ We understood how we are going to work together.
 6. The definition of **DONE** on a task - A task is **DONE** when all the requirement of the task are executed and the issue in the Github Issue Tracker is set "Closed".
 
 ## Scope
-You have created the list of all tasks you currently foresee need to be delivered in order to complete the project. 
+We have created the list of all tasks we currently foresee need to be delivered in order to complete the project. 
 
 ##1st Iteration##
 * [Our vision of the project](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/33)
@@ -53,6 +53,7 @@ You have created the list of all tasks you currently foresee need to be delivere
 * [Filling Issue Tracker with estimated tasks](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues)
 * [Documenting Costumer meetings and communication](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/34)
 * [Use cases](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/9)
+* [Views for Use Cases](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/36)
 * [Setting up test server](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/4)
 * [Installing CodeIgniter web framework](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/6)
 
