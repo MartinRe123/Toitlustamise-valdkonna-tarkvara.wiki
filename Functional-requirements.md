@@ -79,7 +79,7 @@
    [**View - chat window**] ()
 
 1. **Kitchen worker should be able to create kitchen menus**
-   1. The menu should contain info about the foods that are served in kitchen at specific time of the day. 
+   1. The menus should contain info about the foods that are served in kitchen at specific days. 
    
    [**Use Case 5 - creating a Menu**] ()
 
@@ -108,3 +108,5 @@
 1. The user should be able to see daily reports 
    * The reports sorted by the hospital sections:
      *
+
+1. Hospital section workers should be able to create menus for patients.
