@@ -23,4 +23,4 @@
 3. System detects that the "Password"/"Uus parool uuesti" field contains wrong password.
 4. System notifies the user.
 
-**Related issue:** [Create a password changing option] ()
+**Related issue:** [Create a password changing option] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/14)
