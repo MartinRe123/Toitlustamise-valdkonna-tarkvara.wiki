@@ -60,7 +60,7 @@
 
    [**Use Case 6 - reading the About page**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-6-~-reading-the-About-page)
 
-   [**View - "Abi" page**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_View-~-Help-page)
+   [**View - "Abi" page**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_View-~-help-page)
 
 1. **The user is able to use the Chat option**
    * The chat windows has two sections (compared as 1:5):
