@@ -45,15 +45,16 @@ We understood how we are going to work together.
 You have created the list of all tasks you currently foresee need to be delivered in order to complete the project. 
 
 ##1st Iteration##
-* Our vision of the project
-* Project plan
-* Functional requirements
-* Non-functional requirements
-* Collaborative infrastructure (VCS, Wiki)
-* Issue tracker
-* Costumer meetings and communication documentation
-* Use cases
-* Setting up test-server
+* [Our vision of the project](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/33)
+* [Project plan](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/10)
+* [Functional requirements](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/7)
+* [Non-functional requirements](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/8)
+* [Collaborative Infrastructure description](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/11)
+* [Filling Issue Tracker with estimated tasks](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues)
+* [Documenting Costumer meetings and communication](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/34)
+* [Use cases](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/9)
+* [Setting up test server](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/4)
+* [Installing CodeIgniter web framework](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/6)
 
 ##2nd Iteration##
 * [Creating login system](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/2)
