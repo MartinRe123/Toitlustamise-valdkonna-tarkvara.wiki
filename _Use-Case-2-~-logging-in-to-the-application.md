@@ -8,12 +8,19 @@
 
 **Success scenario:** 
 
-1. The user clicks the button "Logi sisse"
-2. Two empty fields are shown:
+1. Two empty fields are shown:
   * "Kasutajanimi" field
   * "Parool" field
-3. The user enters their username to the "Kasutajanimi" field
-4. The user enters their password to the "Parool" field
-5. The user clicks the button "Sisene" to confirm logging in to the application 
+2. The user enters their username to the "Kasutajanimi" field
+3. The user enters their password to the "Parool" field
+4. The user clicks the button "Sisene" to confirm logging in to the application 
+
+**Alernative scenario(s)**
+
+***a) Invalid username/password***
+
+1. User enters invalid username/password.
+2. System detects that this username does not exist or password is not correct.
+3. System displays a notification to user.
 
 **Related issue:** [Create a log in page] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/1)
