@@ -26,7 +26,7 @@
 1. System detects that entered username is already in use.
 2. System displays a notification to Administrator.
 
-***c) Username/passowrd does not satisfy the requirements***
+***c) Username/passowrd does not meet the requirements***
 
 1. System detects that username does not contain only letters and numbers and/or password is less than 8 characters long.
 2. System displays a notification to Administrator.
