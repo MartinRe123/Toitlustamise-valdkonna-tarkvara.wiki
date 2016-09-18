@@ -23,4 +23,4 @@
 2. System detects that this username does not exist or password is not correct.
 3. System displays a notification to user.
 
-**Related issue:** [Create a log in page] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/1)
+**Related issue:** [Create a log in page] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/2)
