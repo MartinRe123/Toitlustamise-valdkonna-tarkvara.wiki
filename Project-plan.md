@@ -39,7 +39,7 @@ We understood how we are going to work together.
 
 5. We gather feedback from the customer via meetings, emails and phone.
 
-6. The definition of **DONE** on a task - A task i **DONE** when all the requirement of the task are executed and the issue in the Github Issue Tracker is set "Closed".
+6. The definition of **DONE** on a task - A task is **DONE** when all the requirement of the task are executed and the issue in the Github Issue Tracker is set "Closed".
 
 ## Scope
 You have created the list of all tasks you currently foresee need to be delivered in order to complete the project. 
