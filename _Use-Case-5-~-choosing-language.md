@@ -13,6 +13,6 @@
 
 **Alternative scenario(s):**
 
-* none
+* none (the lanaguage change will be successfull or there's a flaw at the application's system)
 
 **Related issue:** [Create a language changing option] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/15)
