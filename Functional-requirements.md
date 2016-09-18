@@ -2,7 +2,7 @@
    * The admin should be able to click the button "Loo kasutaja" and then enter the new username and password
    * The username contains only letters and numbers and the password must be at leas 8 characters long
 
-   [**Use Case 1 - registering an account**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-1-~-creating-registration-option)   
+   [**Use Case 1 - registering an account**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-1-~-registering-an-account)   
 
    [**View - creating an account**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_View-~-creating-an-account)
 
