@@ -73,20 +73,7 @@
 
    [**View**] ()
 
-1. **Kitchen worker should be able to create kitchen menus**
-   1. The menus should contain info about the foods that are served in kitchen at specific days. 
-   
-   [**Use Case 5 - creating a Menu**] ()
-
-1. **The user should be able to add detailed components to a certain meal (breakfast, lunch, supper) according to a certain day**
-   * There should be two columns: name (the component's name) and amount (by grams only, otherwise and exception will be thrown)
-   * The user can type multiple lines of components
-   * The application will calculate the whole amount of components and adisplay the number at the end of the components list 
-   * The calculated sum should also be sent to the report page (functionality number ???)
-
-   [**Use Case 6 - adding components to the Menu meals**] ()
-
-1. The application should get the number of patients from [ESTER] () for calculating the whole amount of meals of a certain day
+1. The application should get the number of patients and special specifications if the patients (needs pured meal, is diabetic) from [ESTER] () for calculating the whole amount of meals of a certain day
    * The application processes through all the patients data from ESTER and if the patient is marked at the hospital today (the date of the today's day matches) then a patient will be counted as +1 to the menu page first section
      * Next the application processes the ESTER's data to find out what kind of meal the patient needs:
        * If the patient is male and no  special needs, then +1 to "TAVA M" box
@@ -99,9 +86,56 @@
          * "SUHKRU V N" - String "suhkruvaba" at ESTER's data
          * "PÜR N" - String "püreeritud" at ESTER's data 
          * "2800 CAL" - String "2800 kalorit" at ESTER's data
+   [**Use case 8 - making automated calculations from ESTER**]
+
+1. **The Kitchen worker should be able to create kitchen menus**
+   * The menus should contain information about the foods that are served in kitchen at specific days
+   
+   [**Use Case 9 - creating a menu**] ()
+
+   [**View**] ()
+   
+1. **The Kitchen worker should be able to delete menus and save menus
+   * The user clicks either "Kustuta menüü", "Salvesta menüü" or "Muuda menüüd" button
+
+   [**Use Case 10 - deleting, saving or editing menus]
+
+   [**View**] ()
+
+1. **The Kitchen workershould be able to add detailed components to a certain meal (breakfast, lunch, supper) according to a certain day**
+   * There should be two columns: name (the component's name) and amount (by grams only, otherwise and exception will be thrown)
+   * The user can type multiple lines of components
+   * The application will calculate the whole amount of components and adisplay the number at the end of the components list 
+   * The calculated sum should also be sent to the report page (functionality number ???)
+
+   [**Use Case 11 - adding components to the menu meals**] ()
+
+1. The Hospital Section worker should be able to make orders of meals from the kitchen
+   * The user chooses the most wanted meal by the patients of a certain hospital section
+   * The user confirms the order by clicking the buton "Saada tellimus"
+
+   [**Use Case 12 - making orders of meals**] ()
+
+1. The Hospital Section worker should be able to change the orders of meals from the kitchen
+   * The user clicks the button "Muuda tellimust"
+   * The user clicks the button "Saada tellimus", when changes are done
+
+   [**Use Case 13 - changing orders of meals**]
+
+1. The Hospital Section worker should be able to add comments to the order
+   * The user click the Button "Täpsusta tellimust"
+   * The user should be able to write in free form some exceptions of the meals (for example a patient has some special needs, that it's impossible to specify by using the application's options)
+
+   [**Use Case 14 - adding comments to orders of meals**]
+
 
 1. The user should be able to see daily reports 
-   * The reports sorted by the hospital sections:
-     *
+   * The user opens the "Raportid" section and sees [this] () view
 
-1. Hospital section workers should be able to create menus for patients.
+   [**Use case 15 - examing the reports**] ()
+
+1. The user should be able to filter out older menus with diets
+   * The user opens the "Arhiiv" section
+   * The user sets the options to needed interval
+
+   [**Use Case 16 - filtering out certain time interval menus with diets**] ()
