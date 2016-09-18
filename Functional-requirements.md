@@ -54,7 +54,7 @@
       * "Using the chat" detailed description
       * Possible exceptions/errors and finding the solution
 
-   [**Use Case 3 - reading the About page**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-1-~-reading-the-About-page)
+   [**Use Case 6 - reading the About page**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-1-~-reading-the-About-page)
 
 1. **The user is able to use the Chat option**
    * The chat windows has two sections (compared as 1:5):
@@ -62,7 +62,7 @@
       * smaller field, where the message will be typed
    * The chat window size is compared with the apllication's page size as 1:10
 
-   [**Use Case 4 - using the Chat option**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-4-~-using-the-Chat-option)
+   [**Use Case 7 - using the Chat option**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-4-~-using-the-Chat-option)
 
 1. **The user should be able to create menus**
    1. The menu should be a 8x4 table (8 rows, 4 columns)
