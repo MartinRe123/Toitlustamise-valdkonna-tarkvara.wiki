@@ -7,11 +7,11 @@
 **Conclusion**
 * Received detailed list of requirements from the Customer
 
-# 2nd Communication by E-mail (09.09.16)
+# 2nd Communication by E-mail (14.09.16)
 
 **Participants:** Customer, Martin
 
-**Time:** 14:00
+**Time:** 21:00
 
 **Conclusion**
 * Received specifications for the previously sent list (see 1st Communication by E-mail)
