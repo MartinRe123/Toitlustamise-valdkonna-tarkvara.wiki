@@ -6,6 +6,6 @@
 * [Use case 4] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-4-~-change-password)
 * [Use case 5] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-1-~-reading-the-About-page)
 * [Use case 6] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-4-~-using-the-Chat-option)
-* [Use case 7] ()
+* [Use case 7] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-7-~-using-the-Chat-option)
 * [Use case 8] ()
 * [Use case 9] ()
