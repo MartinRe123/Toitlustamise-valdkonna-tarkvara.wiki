@@ -78,15 +78,8 @@
 
    [**View - chat window**] ()
 
-1. **The user should be able to create menus**
-   1. The menu should be a 8x4 table (8 rows, 4 columns)
-   1. The menu should have the following columns: 
-      * Day (Monday to Sunday)
-      * Breakfast (the name of the breakfast served)
-      * Lunch (the name of the lunch served)
-      * Supper (the name of the supper served)
-   1. The user doesn't have to enter the names of days, they are already typed in the table as default
-   1. At the bottom of the menu's table the user chooses the starting date of the menu and the end date
+1. **Kitchen worker should be able to create kitchen menus**
+   1. The menu should contain info about the foods that are served in kitchen at specific time of the day. 
    
    [**Use Case 5 - creating a Menu**] ()
 
