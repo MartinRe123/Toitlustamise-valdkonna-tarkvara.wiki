@@ -28,6 +28,8 @@ The mentor is able to access the "wiki" in read-only mode.
 ## Issue Tracker
 [Github Issue Tracker](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues) is in use. 
 
-Tasks for the 2nd iteration are entered and assigned to team members. (**must be done**) 
+Tasks for the 2nd iteration are entered and assigned to team members.
 
-Tasks in issue tracker are linked to the detailed requirements (on those requirements which are already detailed). The mentor must be able to access the issue tracker in read-only mode.
+Tasks in issue tracker are linked to the detailed requirements (on those requirements which are already detailed). 
+
+The mentor is be able to access the issue tracker in read-only mode.
