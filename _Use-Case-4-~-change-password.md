@@ -19,7 +19,8 @@
 ***a) Inserted old password is wrong / field "Uus parool uuesti" field does not contain same password as "Uus parool" field***
 
 1. The user inserts wrong password to the "Password"/"Uus parool uuesti" field.
-2. System detects that the "Password"/"Uus parool uuesti" field contains wrong password.
-3. System notifies the user.
+2. The user clicks the button "Kinnita" to confirm changes
+3. System detects that the "Password"/"Uus parool uuesti" field contains wrong password.
+4. System notifies the user.
 
 **Related issue:** [Create a password changing option] ()
