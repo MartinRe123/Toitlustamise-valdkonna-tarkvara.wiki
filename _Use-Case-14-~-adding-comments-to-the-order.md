@@ -15,4 +15,4 @@
 
 * none (the button just needs to be clicked and after that anyting that the user types won't be counted wrong)
 
-**Related issue:** 
+**Related issue:** [Commenting menus] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/23)
