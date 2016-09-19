@@ -107,7 +107,7 @@
    * The application will calculate the whole amount of components and adisplay the number at the end of the components list 
    * The calculated sum should also be sent to the report page (see functionality number 15)
 
-   [**Use Case 11 - adding components to the menu meals**] ()
+   [**Use Case 11 - adding components to the menu meals**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-11-~-adding-detailed-components-to-the-menu-meals)
 
 1. **The Hospital Section worker should be able to make orders of meals from the kitchen**
    * The user chooses the most wanted meal by the patients of a certain hospital section
