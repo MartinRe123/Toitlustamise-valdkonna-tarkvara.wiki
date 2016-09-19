@@ -17,4 +17,4 @@
 1. The user is able to send the order (click the button "Saada tellimus")
 2. The Kitchen workder won't get the order as the certain day's meal (or the entire menu) is missing
 
-**Related issue:** 
+**Related issue:** [Making orders of meals] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/37)
