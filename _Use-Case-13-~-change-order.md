@@ -16,4 +16,4 @@
 
 * none (as only the button's "Saada tellimus" effectiveness matters at this point, anything else ise functional requirement number 12 alternative scenario)
 
-**Related issue:** 
+**Related issue:** [Making changes in orders] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/38)
