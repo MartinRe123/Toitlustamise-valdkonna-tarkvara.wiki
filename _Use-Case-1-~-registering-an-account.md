@@ -1,4 +1,4 @@
-.**Functional requirements covered:**
+**Functional requirements covered:**
 
 1. The user "Admin" should be able to create accounts for Kitchen workers and Hospital Section workers
 
