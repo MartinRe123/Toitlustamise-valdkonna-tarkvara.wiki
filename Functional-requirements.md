@@ -125,8 +125,7 @@
    * The user click the Button "Täpsusta tellimust"
    * The user should be able to write in free form some exceptions of the meals (for example a patient has some special needs, that it's impossible to specify by using the application's options)
 
-   [**Use Case 14 - adding comments to orders of meals**] ()
-
+   [**Use Case 14 - adding comments to orders of meals**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-14-~-adding-comments-to-the-order)
 
 1. **The user should be able to see daily reports** 
    * The user opens the "Raportid" section and sees [this] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_View-~-reports-page) view
