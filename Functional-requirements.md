@@ -73,7 +73,7 @@
 
    [**View**] ()
 
-1. **The application should get the number of patients and special specifications if the patients (needs pured meal, is diabetic) from [ESTER] () for calculating the whole amount of meals of a certain day**
+1. **The application should get the number of patients and special specifications if the patients (needs pured meal, is diabetic) from [ESTER] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_What-is-ESTER%3F) for calculating the whole amount of meals of a certain day**
    * The application processes through all the patients data from ESTER and if the patient is marked at the hospital today (the date of the today's day matches) then a patient will be counted as +1 to the menu page first section
      * Next the application processes the ESTER's data to find out what kind of meal the patient needs:
        * If the patient is male and no  special needs, then +1 to "TAVA M" box
