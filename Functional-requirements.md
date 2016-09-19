@@ -113,7 +113,7 @@
    * The user chooses the most wanted meal by the patients of a certain hospital section
    * The user confirms the order by clicking the buton "Saada tellimus"
 
-   [**Use Case 12 - making orders of meals**] ()
+   [**Use Case 12 - making orders of meals**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-12-~-making-orders)
 
 1. **The Hospital Section worker should be able to change the orders of meals from the kitchen**
    * The user clicks the button "Muuda tellimust"
