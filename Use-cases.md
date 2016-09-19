@@ -12,4 +12,7 @@
 * [Use case 10] ()
 * [Use case 11] ()
 * [Use case 12] ()
-* [Use case 12] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-8-~-creating-hospital-section-menus)
+* [Use case 13] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-8-~-creating-hospital-section-menus)
+* [Use case 14] ()
+* [Use case 15] ()
+* [Use case 16] ()
