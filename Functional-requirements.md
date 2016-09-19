@@ -87,7 +87,7 @@
          * "PÜR N" - String "püreeritud" at ESTER's data 
          * "2800 CAL" - String "2800 kalorit" at ESTER's data
    
-   [**Use case 8 - making automated calculations from ESTER**] ()
+   [**Use case 8 - making automated calculations from ESTER**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case--8-~-making-automated-calculations-from-ESTER)
 
 1. **The Kitchen worker should be able to create kitchen menus**
    * The menus should contain information about the foods that are served in kitchen at specific days
