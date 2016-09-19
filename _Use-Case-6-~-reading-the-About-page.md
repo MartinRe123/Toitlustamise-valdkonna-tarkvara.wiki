@@ -11,4 +11,10 @@
 1. User clicks the button "About" on the left side of the main page
 2. A window opens, where the user can read the usage options of the application
 
+**Alternative scenario(s):**
+
+***a) Unable to read the text***
+
+1. The text is displayed faintly, so that it's hard or unable to read it
+
 **Related issue:** [Create an About page] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/1)
