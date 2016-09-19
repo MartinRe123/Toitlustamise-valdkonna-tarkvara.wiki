@@ -22,4 +22,4 @@
 
 1.The data from ESTER won't match by hospital section or food preferences
 
-**Related issue:**
+**Related issue:** [Getting information from ESTER] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/29)
