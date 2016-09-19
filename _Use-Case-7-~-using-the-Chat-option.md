@@ -12,7 +12,13 @@
 2. Small popup window appears on the screen.
 3. User selects another user who will receive the message.
 4. User inserts message to the message field.
-5. User clicks "saada" button to send the message.
+5. User presses ENTER button to send the message.
+
+**Alternative scenario(s):**
+
+***a) Internet connection lost***
+
+1. User sends a message, but the potential receiver doesn't receive it
 
 
 **Related issue:** 
