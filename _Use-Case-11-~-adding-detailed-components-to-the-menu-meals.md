@@ -18,4 +18,4 @@
 1. The user enters the component for example by the followwing form: amount - name
 2. The application won't count the amount to the report page
 
-**Related issue:** 
+**Related issue:** [Modifying kitchen menu] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/18)
