@@ -20,4 +20,4 @@
 1. The user enters instead of the current date form (day/month/year) something else (for example month/day/year)
 2. The filtered menus are either wrong or won't be displayed, because month number is <= 12, but user could have been entered 30 for example
 
-**Related issue:** 
+**Related issue:** [Sorting system in archive] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/28)
