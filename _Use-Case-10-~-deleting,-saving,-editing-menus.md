@@ -18,4 +18,4 @@
 
 1. The user clicks "Salvesta menüü", but the menu won't go to the archieve (to search the menu later)
 
-**Related issue:** 
+**Related issue:** [Deleting, saving or editing kitchen menu] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/26)
