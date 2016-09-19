@@ -21,4 +21,4 @@
 1. User sends a message, but the potential receiver doesn't receive it
 
 
-**Related issue:** 
+**Related issue:** [Implement the chat] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/16)
