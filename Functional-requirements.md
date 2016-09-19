@@ -119,7 +119,7 @@
    * The user clicks the button "Muuda tellimust"
    * The user clicks the button "Saada tellimus", when changes are done
 
-   [**Use Case 13 - changing orders of meals**] ()
+   [**Use Case 13 - changing orders of meals**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-13-~-change-order)
 
 1. **The Hospital Section worker should be able to add comments to the order**
    * The user click the Button "Täpsusta tellimust"
