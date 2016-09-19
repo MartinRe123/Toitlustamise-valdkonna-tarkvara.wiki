@@ -96,7 +96,7 @@
 
    [**View**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_View-~-create-a-menu)
    
-1. **The Kitchen worker should be able to delete menus and save menus**
+1. **The Kitchen worker should be able to delete menus, save menus or edit menus**
    * The user clicks either "Kustuta menüü", "Salvesta menüü" or "Muuda menüüd" button
 
    [**Use Case 10 - deleting, saving or editing menus**] ()
