@@ -121,19 +121,19 @@
    * The user clicks the button "Muuda tellimust"
    * The user clicks the button "Saada tellimus", when changes are done
 
-   [**Use Case 13 - changing orders of meals**]
+   [**Use Case 13 - changing orders of meals**] ()
 
 1. **The Hospital Section worker should be able to add comments to the order**
    * The user click the Button "Täpsusta tellimust"
    * The user should be able to write in free form some exceptions of the meals (for example a patient has some special needs, that it's impossible to specify by using the application's options)
 
-   [**Use Case 14 - adding comments to orders of meals**]
+   [**Use Case 14 - adding comments to orders of meals**] ()
 
 
 1. **The user should be able to see daily reports** 
    * The user opens the "Raportid" section and sees [this] () view
 
-   [**Use case 15 - examing the reports**] 
+   [**Use case 15 - examing the reports**] ()
 
    [**Viev**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_View-~-reports-page)
 
