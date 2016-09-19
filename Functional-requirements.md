@@ -99,7 +99,7 @@
 1. **The Kitchen worker should be able to delete menus and save menus**
    * The user clicks either "Kustuta menüü", "Salvesta menüü" or "Muuda menüüd" button
 
-   [**Use Case 10 - deleting, saving or editing menus]
+   [**Use Case 10 - deleting, saving or editing menus**] ()
 
    [**View**] ()
 
