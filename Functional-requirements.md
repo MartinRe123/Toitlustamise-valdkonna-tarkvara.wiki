@@ -92,9 +92,9 @@
 1. **The Kitchen worker should be able to create kitchen menus**
    * The menus should contain information about the foods that are served in kitchen at specific days
    
-   [**Use Case 9 - creating a menu**] ()
+   [**Use Case 9 - creating a menu**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case--9-~-creating-a-menu)
 
-   [**View**] ()
+   [**View**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_View-~-create-a-menu)
    
 1. **The Kitchen worker should be able to delete menus and save menus**
    * The user clicks either "Kustuta menüü", "Salvesta menüü" or "Muuda menüüd" button
@@ -133,7 +133,9 @@
 1. **The user should be able to see daily reports** 
    * The user opens the "Raportid" section and sees [this] () view
 
-   [**Use case 15 - examing the reports**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_View-~-reports-page)
+   [**Use case 15 - examing the reports**] 
+
+   [**Viev**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_View-~-reports-page)
 
 1. **The user should be able to filter out older menus with diets**
    * The user opens the "Arhiiv" section
