@@ -17,4 +17,4 @@
 
 1. The user can see the report table, but the table isn't correct by data
 
-**Related issue:** 
+**Related issue:** [View for reports] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/19)
