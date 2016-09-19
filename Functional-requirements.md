@@ -137,4 +137,6 @@
    * The user opens the "Arhiiv" section
    * The user sets the options to needed interval
 
-   [**Use Case 16 - filtering out certain time interval menus with diets**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_View-~-archive-page)
+   [**Use case 16 - filtering out certain time interval menus with diets**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-16-~-filtering-menus)
+
+   [**View**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_View-~-archive-page)
