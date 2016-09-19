@@ -129,11 +129,11 @@
 
 
 1. **The user should be able to see daily reports** 
-   * The user opens the "Raportid" section and sees [this] () view
+   * The user opens the "Raportid" section and sees [this] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_View-~-reports-page) view
 
    [**Use case 15 - examing the reports**] ()
 
-   [**Viev**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_View-~-reports-page)
+   
 
 1. **The user should be able to filter out older menus with diets**
    * The user opens the "Arhiiv" section
