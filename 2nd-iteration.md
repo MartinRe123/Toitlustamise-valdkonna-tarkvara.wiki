@@ -1,5 +1,5 @@
 * [Build process and deployment](v)
-* [Scope](v)
+* [Scope](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Scope)
 * [Release notes](v)
 
 **For the second iteration we have done the following:**
