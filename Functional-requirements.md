@@ -9,7 +9,6 @@
 
 1. **The user (Admin, Kitchen worker or Hospital Section worker) should be able to log in to the application**
    * The domain name of the application should be https://toit.valgahaigla.ee/
-   * The user identifies himself/herself, by selecting either Admin, Kitchen worker or Hospital Section worker
    * The username will be entered to the "Kasutajanimi"field
    * The password will be entered to the "Parool" field
    
