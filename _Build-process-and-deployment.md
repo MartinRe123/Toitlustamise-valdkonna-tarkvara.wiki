@@ -2,5 +2,6 @@ _The procedure for building the application is simple. Ideally it should be just
 
 ### Run the project
 
-1. Clone the repository `git clone https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara.git`
-2. Open in your browser `http://valgahaiglacatering.rf.gd/`
+1. Open command line and navigate to the folder you want to clone the project
+2. Clone the repository using `git clone https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara.git`
+3. Open in your browser `http://valgahaiglacatering.rf.gd/`
