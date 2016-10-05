@@ -15,8 +15,7 @@
    [**Use Case 2 - logging in to the application**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-2-~-logging-in-to-the-application)
 
    [**View**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_View-~-logging-in-page)
-   [**View - logged in as Admin**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_View-~-logged-in-as-Admin)
-   [**View - logged in as Kitchen**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_View-~-logged-in-as-Kitchen-worker) - same view for Hospital Section worker ("Köök" replaced with "Hospital Section")
+
 
 1. **The user should be able to restore password if it has been forgotten or got lost for some reason**
    * The user should be able to: 
