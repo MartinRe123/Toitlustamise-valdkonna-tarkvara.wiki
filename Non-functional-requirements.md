@@ -1,4 +1,4 @@
-* The application should support from the version and later of the following web browsers by maintaining 100% of the required functionalities:
+* The application should support from the versions mentioned below and later of the following web browsers by maintaining 100% of the required functionalities:
    * Google Chrome 40.0
    * Mozilla Firefox 36.0
    * Microsoft Edge 20.1
