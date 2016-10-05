@@ -23,9 +23,9 @@ We have agreed both among ourselves and with the customer how and when and via w
 ## Work process
 We understood how we are going to work together.
 
-1. The customer is going to understand what we are going to build and we show to the costumer regularly what have we done.
+1. The customer is going to understand what we are going to build and we show to the costumer regularly what have we done. We have regular meeting with costumers, where we show what we have done so far and discuss what we do next.
 
-2. We are determined that the customer is accepting our solution proposal by direct feedback.
+2. We are determined that the customer is accepting our solution proposal by direct feedback in meetings and email communication.
 
 3. The accepted solution is going to build by using Scrum.
 
