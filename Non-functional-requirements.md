@@ -1,20 +1,20 @@
-* The application should support the latest versions of the following web browsers by maintaining 100% of the required functionalities:
-   * Google Chrome
-   * Mozilla Firefox
-   * Microsoft Edge
-   * Safari
-   * Internet Explorer
+* The application should support from the version and later of the following web browsers by maintaining 100% of the required functionalities:
+   * Google Chrome 40.0
+   * Mozilla Firefox 36.0
+   * Microsoft Edge 20.1
+   * Safari 8.0
+   * Internet Explorer 11.0
 
    We will use the browsers and make sure that 100% of functionality remains with all of them.
 
 
-* The application should have 100% of the functionalities with different window sizes. We will test the application on mobile, tablet and with different page resolutions.
+* The application should have 100% of the functionalities with the most common window sizes. We will test the application on mobile, tablet and PC.
 
 * All the pages on the application should load faster than 3 seconds. We will use https://tools.pingdom.com using the Stockholm location to test the speed for each page.
 
 * Chat messages should be received in less than 10 seconds. Meaning that if user A sends a message then user B should receive the message in less than 10 seconds. We will test it using 2 users and checking how long it takes for the message to arrive.
 
-* Application should be running 24/7. We will check if the uptime is close to 100%.
+* Application should be running 95% of the time. Other 5% remains for updates and maintenance.
 
 * Application should have atleast 75 Google pagespeed rating (https://developers.google.com/speed/). We will check that each page has atleast 75 rating.
 
