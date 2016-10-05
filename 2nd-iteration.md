@@ -1,6 +1,6 @@
-* [Build process and deployment](v)
+* [Build process and deployment](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Build-process-and-deployment)
 * [Scope](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Scope)
-* [Release notes](v)
+* [Release notes](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Release-notes)
 
 **For the second iteration we have done the following:**
 * [Continuous Integration](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_CI)
