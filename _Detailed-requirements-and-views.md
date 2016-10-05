@@ -2,3 +2,4 @@ _At least 75% of the requirements identified and marked as in the scope of the w
 
 
 * [Functional requirements](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/Functional-requirements)
+* [Views](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/Views)
