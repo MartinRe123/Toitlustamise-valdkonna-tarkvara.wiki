@@ -1,3 +1,4 @@
+* [Application](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_App)
 * [Build process and deployment](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Build-process-and-deployment)
 * [Scope](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Scope)
 * [Release notes](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Release-notes)
