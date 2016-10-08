@@ -97,7 +97,7 @@
 1. **The Kitchen worker should be able to delete menus, save menus or edit menus**
    * The user clicks either "Kustuta menüü", "Salvesta menüü" or "Muuda menüüd" button
 
-   [**Use Case 10 - deleting, saving or editing menus**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-10-~-deleting,-saving,-editing-menus)
+   [**Use Case 10 - deleting, editing menus**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-10-~-deleting,-editing-menus)
 
 1. **The Kitchen workers hould be able to add detailed components to a certain meal (breakfast, lunch, supper) according to a certain day**
    * There should be two columns: name (the component's name) and amount (by grams only, otherwise and exception will be thrown)
