@@ -23,10 +23,15 @@
 6. System saves all the changes.
 
 ***Deleting menus***
+
 1. The user selects a menu from menus list.
+
 2. User clicks on "Kustuta menüü" button.
+
 3. System displays a notification about deleting a menu.
+
 4. User clicks on "Kustuta" button.
+
 5. System deletes the selected menu.
 
 **Alternative scenario(s):**
@@ -34,7 +39,13 @@
 ***a) User accidentally clicks on "Kustuta menüü" button***
 
 1. The user clicks on "Kustuta menüü" button.
+
 2. System displays a notification about deleting a menu.
+
 3. User clicks on "Tühista" button.
 
-**Related issue:** [Deleting, saving or editing kitchen menu] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/26)
+**Related issue:** 
+
+[Deleting kitchen menu] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/26)
+
+[Editing kitchen menu] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/39)
