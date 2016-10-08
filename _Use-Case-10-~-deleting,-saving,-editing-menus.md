@@ -9,11 +9,17 @@
 **Success scenario:** 
 
 ***Editing menus***
+
 1. The user selects a menu from menus list.
+
 2. User clicks on "Muuda menüüd" button.
+
 3. System makes menu editable.
+
 4. User changes values in menu.
+
 5. User clicks on "Salvesta muudatused" button.
+
 6. System saves all the changes.
 
 ***Deleting menus***
