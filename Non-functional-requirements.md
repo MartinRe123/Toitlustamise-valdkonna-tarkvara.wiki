@@ -8,7 +8,16 @@
    We will use the browsers and make sure that 100% of functionality remains with all of them.
 
 
-* The application should have 100% of the functionalities with the most common window sizes. We will test the application on mobile, tablet and PC.
+* The application should have 100% of the functionalities with the most common window sizes:
+1. 1366x768
+1024x768
+1280x800
+768x1024
+1280x1024
+1920x1080
+1440x900
+320x480
+ We will test the application on mobile, tablet and PC.
 
 * All the pages on the application should load faster than 3 seconds. We will use https://tools.pingdom.com using the Stockholm location to test the speed for each page.
 
