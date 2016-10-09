@@ -89,6 +89,8 @@
    
    [**Use case 8 - making automated calculations from ESTER**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case--8-~-making-automated-calculations-from-ESTER)
 
+   View cannot be provided for this functionality.
+
 1. **The Kitchen worker should be able to create kitchen menus**
    * The menus should contain information about the foods that are served in kitchen at specific days
    
