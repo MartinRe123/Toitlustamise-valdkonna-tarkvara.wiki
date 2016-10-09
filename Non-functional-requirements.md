@@ -10,7 +10,7 @@
 
 * The application should have 100% of the functionalities with the most common window sizes:
    1. 1366x768 (pixels)
-      1024x768
+   1. 1024x768
       1280x800
       768x1024
       1280x1024
