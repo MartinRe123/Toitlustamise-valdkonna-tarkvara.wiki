@@ -62,12 +62,12 @@ We have created the list of all tasks we currently foresee need to be delivered 
 * [Creating About page](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/1)
 * [Multilanguage support](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/15)
 * [Creating registration system](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/12)
-* [Creating password recovery system](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/13)
-* [Creating a password changing option](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/14)
 * [Setting up a database and populating it with test data](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/5)
 * [Making orders of meals](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/37)
 
 ##3rd Iteration##
+* [Creating password recovery system](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/13)
+* [Creating a password changing option](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/14)
 * [System to create kitchen menus](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/17)
 * [Modifying kitchen menus](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/18)
 * [View for reports](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/19)
