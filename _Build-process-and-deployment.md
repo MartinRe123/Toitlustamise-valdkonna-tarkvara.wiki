@@ -29,7 +29,7 @@ To deploy the application we used XAMPP software.
 
 ![](https://i.gyazo.com/28585b6c6ef75f12711eb9383758926d.png)
 
-* Into the SQL copy and paste(1) the code that is at the bottom of this page. Then press Mine/Go(2)
+* Into the SQL copy and paste(1) the code that can be found here [http://pastebin.com/7V60psZy](http://pastebin.com/7V60psZy). Then press Mine/Go(2)
 
 ![](https://i.gyazo.com/2b26bd634ae32512fee1e72faff7acd2.png)
 
@@ -43,27 +43,4 @@ To deploy the application we used XAMPP software.
 We also have a live demo [http://valgahaiglacatering.rf.gd/](http://valgahaiglacatering.rf.gd/)
 
 
-## SQL code:
-`
 
-SET SQL_MODE="NO_AUTO_VALUE_ON_ZERO"; SET time_zone = "+00:00";
-
-/!40101 SET @OLD_CHARACTER_SET_CLIENT=@@CHARACTER_SET_CLIENT */; /!40101 SET @OLD_CHARACTER_SET_RESULTS=@@CHARACTER_SET_RESULTS /; /!40101 SET @OLD_COLLATION_CONNECTION=@@COLLATION_CONNECTION /; /!40101 SET NAMES utf8 */;
-
-CREATE TABLE IF NOT EXISTS kitchen_menu ( date date NOT NULL, breakfast varchar(1000) CHARACTER SET utf8 NOT NULL, lunch varchar(1000) CHARACTER SET utf8 NOT NULL, supper varchar(1000) CHARACTER SET utf8 NOT NULL, breakfast_info varchar(1000) CHARACTER SET utf8 NOT NULL, lunch_info varchar(1000) CHARACTER SET utf8 NOT NULL, supper_info varchar(1000) CHARACTER SET utf8 NOT NULL, worker_name varchar(50) CHARACTER SET utf8 NOT NULL, PRIMARY KEY (date) ) ENGINE=MyISAM DEFAULT CHARSET=latin1;
-
-INSERT INTO kitchen_menu (date, breakfast, lunch, supper, breakfast_info, lunch_info, supper_info, worker_name) VALUES ('2016-10-12', 'Mannapuder;Võileib;Piimasupp', 'Kartul ja hakklihakaste;Kapsahautis;', 'Võileib;Hakklihasupp;', '150g mannat, veel mingisugusei asju väga mitu grammi jne...;üks viil musta leiba, 10g võid, 20g keeduvorsti;250ml piima, 100g makarone', '150g kartulit, 75g hakkliha, 100ml piima, jne...;120g kapsast, 50g hakkliha, jne...;', 'üks viil musta leiba, 10g võid, 20g keeduvorsti;60g hakkliha, 200ml vett, jne...;', 'Kitchen1'), ('2016-10-13', 'Mannapuder;Võileib;Piimasupp', 'Kartul ja hakklihakaste;Kapsahautis;', 'Võileib;Hakklihasupp;', '150g mannat, veel mingisugusei asju väga mitu grammi jne...;üks viil musta leiba, 10g võid, 20g keeduvorsti;250ml piima, 100g makarone', '150g kartulit, 75g hakkliha, 100ml piima, jne...;120g kapsast, 50g hakkliha, jne...;', 'üks viil musta leiba, 10g võid, 20g keeduvorsti;60g hakkliha, 200ml vett, jne...;', 'Kitchen1'), ('2016-10-14', 'Mannapuder;Võileib;Piimasupp', 'Kartul ja hakklihakaste;Kapsahautis;', 'Võileib;Hakklihasupp;', '150g mannat, veel mingisugusei asju väga mitu grammi jne...;üks viil musta leiba, 10g võid, 20g keeduvorsti;250ml piima, 100g makarone', '150g kartulit, 75g hakkliha, 100ml piima, jne...;120g kapsast, 50g hakkliha, jne...;', 'üks viil musta leiba, 10g võid, 20g keeduvorsti;60g hakkliha, 200ml vett, jne...;', 'Kitchen1'), ('2016-10-15', 'Mannapuder;Võileib;Piimasupp', 'Kartul ja hakklihakaste;Kapsahautis;', 'Võileib;Hakklihasupp;', '150g mannat, veel mingisugusei asju väga mitu grammi jne...;üks viil musta leiba, 10g võid, 20g keeduvorsti;250ml piima, 100g makarone', '150g kartulit, 75g hakkliha, 100ml piima, jne...;120g kapsast, 50g hakkliha, jne...;', 'üks viil musta leiba, 10g võid, 20g keeduvorsti;60g hakkliha, 200ml vett, jne...;', 'Kitchen1');
-
-CREATE TABLE IF NOT EXISTS order ( id int(11) NOT NULL AUTO_INCREMENT, date date NOT NULL, breakfast varchar(100) NOT NULL, lunch varchar(100) NOT NULL, supper varchar(100) NOT NULL, PRIMARY KEY (id), UNIQUE KEY date (date) ) ENGINE=MyISAM DEFAULT CHARSET=latin1 AUTO_INCREMENT=1 ;
-
-CREATE TABLE IF NOT EXISTS section_menu ( date date NOT NULL, breakfast varchar(100) NOT NULL, lunch varchar(100) NOT NULL, supper varchar(100) NOT NULL, username varchar(100) NOT NULL, PRIMARY KEY (date) ) ENGINE=MyISAM DEFAULT CHARSET=latin1;
-
-INSERT INTO section_menu (date, breakfast, lunch, supper, username) VALUES ('2016-10-11', 'Piimasupp', 'Kapsahautis', 'Hakklihasupp', 'testtest');
-
-CREATE TABLE IF NOT EXISTS user ( username varchar(20) CHARACTER SET utf8 NOT NULL, email varchar(40) CHARACTER SET utf8 NOT NULL, password varchar(40) CHARACTER SET utf8 NOT NULL, role varchar(20) CHARACTER SET utf8 NOT NULL COMMENT 'Admin, kitchen or hospital section worker', PRIMARY KEY (username), UNIQUE KEY email (email) ) ENGINE=MyISAM DEFAULT CHARSET=latin1;
-
-INSERT INTO user (username, email, password, role) VALUES ('testtest', 'test@test.test', '05a671c66aefea124cc08b76ea6d30bb', 'admin');
-
-/!40101 SET CHARACTER_SET_CLIENT=@OLD_CHARACTER_SET_CLIENT */; /!40101 SET CHARACTER_SET_RESULTS=@OLD_CHARACTER_SET_RESULTS /; /!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
-
-`
