@@ -103,7 +103,7 @@
 
    [**Use Case 10 - deleting, editing menus**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-10-~-deleting,-editing-menus)
 
-   [**View**] ()
+   [**View**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_View-~-deleting-and-editing-menus)
 
 1. **The Kitchen workers should be able to add detailed components to a certain meal (breakfast, lunch, supper) according to a certain day**
    * There should be two columns: name (the component's name) and amount (by grams only, otherwise and exception will be thrown)
