@@ -99,7 +99,7 @@
 
    [**Use Case 10 - deleting, editing menus**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-10-~-deleting,-editing-menus)
 
-1. **The Kitchen workers hould be able to add detailed components to a certain meal (breakfast, lunch, supper) according to a certain day**
+1. **The Kitchen workers should be able to add detailed components to a certain meal (breakfast, lunch, supper) according to a certain day**
    * There should be two columns: name (the component's name) and amount (by grams only, otherwise and exception will be thrown)
    * The user can type multiple lines of components
    * The application will calculate the whole amount of components and adisplay the number at the end of the components list 
@@ -109,7 +109,7 @@
 
 1. **The Hospital Section worker should be able to make orders of meals from the kitchen**
    * The user chooses the most wanted meal by the patients of a certain hospital section
-   * The user confirms the order by clicking the buton "Saada tellimus"
+   * The user confirms the order by clicking the button "Saada tellimus"
 
    [**Use Case 12 - making orders of meals**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-12-~-making-orders)
 
