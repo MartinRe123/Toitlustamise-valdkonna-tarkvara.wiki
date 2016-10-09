@@ -6,8 +6,8 @@ _Reading the release notes gives an overview what features of the system are sup
 * Login system
 * Registering an account
 * Functionality [number 12] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-12-~-making-orders)
-* About ("Abi") page ([details]) (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-6-~-reading-the-About-page)
-* Option to change language ([details]) (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-5-~-choosing-language)
+* About ("Abi") page [details] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-6-~-reading-the-About-page)
+* Option to change language [details] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-5-~-choosing-language)
 
 **Bugs fixed:**
 * Fixed a bug, which didn't tell the user what exactly happened if the password was entered incorrectly
