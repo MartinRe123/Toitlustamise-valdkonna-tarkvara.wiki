@@ -8,8 +8,9 @@
 
 **Success scenario:** 
 
-1. The user chooses the wanted meals from the menu table by clicking the most suitable meal field
-2. If the choice is final, the user clicks "Saada tellimus"
+1. The user chooses the wanted meals from the menu table by clicking the most suitable meal field.
+2. If the choice is final, the user clicks "Saada tellimus".
+3. System sends order to the database.
 
 
 **Related issue:** [Making orders of meals] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/37)
