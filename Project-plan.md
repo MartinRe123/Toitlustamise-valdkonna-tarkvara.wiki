@@ -65,14 +65,15 @@ We have created the list of all tasks we currently foresee need to be delivered 
 * [Creating password recovery system](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/13)
 * [Creating a password changing option](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/14)
 * [Setting up a database and populating it with test data](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/5)
+* [Making orders of meals](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/37)
 
-##3rd and 4th Iteration##
+##3rd Iteration##
 * [System to create kitchen menus](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/17)
-* [Implementing the chat](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/16)
 * [Modifying kitchen menus](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/18)
 * [View for reports](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/19)
 * [Designing buttons](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/20)
 * [Adding detailed components to a certain meal](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/21)
+* [Making changes in orders](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/38)
 * [Selecting hospital section menus](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/22)
 * [Commenting hospital section menus](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/23)
 * [Modifying hospital section menus](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/24)
@@ -80,8 +81,13 @@ We have created the list of all tasks we currently foresee need to be delivered 
 * [Deleting hospital section menus](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/26)
 * [Archive system for menus](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/27)
 * [Sorting system in archive](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/28)
-* [Getting information from ESTER](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/29)
 * [Writing tests for account procedures](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/30)
 * [Writing tests for procedures with menus ](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/31)
+
+
+##4th Iteration##
+
+* [Implementing the chat](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/16)
+* [Getting information from ESTER](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/29)
 * [All functionalities are covered with tests](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/32)
 * [Final web design](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/35)
