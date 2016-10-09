@@ -11,8 +11,8 @@ _Reading the release notes gives an overview what features of the system are sup
 
 **Bugs fixed:**
 * Fixed a bug, which didn't tell the user what exactly happened if the password was entered incorrectly
+* User can create section menus without making any choises for breakfast, lunch, supper.
 
 **Remaining issues:**
 * About page doesn't contain any useful information yet
 * Language changing is working, but pages are not yet translated completely.
-* User can create section menus without making any choises for breakfast, lunch, supper.
