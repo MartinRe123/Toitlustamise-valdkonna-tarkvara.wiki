@@ -44,72 +44,72 @@ We also have a live demo `http://valgahaiglacatering.rf.gd/`
 
 
 ## SQL code:
-`_SET SQL_MODE="NO_AUTO_VALUE_ON_ZERO";_`
-`_SET time_zone = "+00:00";_`
+SET SQL_MODE="NO_AUTO_VALUE_ON_ZERO";
+SET time_zone = "+00:00";
 
 
-`_/*!40101 SET @OLD_CHARACTER_SET_CLIENT=@@CHARACTER_SET_CLIENT */;_`
-`_/*!40101 SET @OLD_CHARACTER_SET_RESULTS=@@CHARACTER_SET_RESULTS */;_`
-`_/*!40101 SET @OLD_COLLATION_CONNECTION=@@COLLATION_CONNECTION */;_`
-`_/*!40101 SET NAMES utf8 */;_`
+/*!40101 SET @OLD_CHARACTER_SET_CLIENT=@@CHARACTER_SET_CLIENT */;
+/*!40101 SET @OLD_CHARACTER_SET_RESULTS=@@CHARACTER_SET_RESULTS */;
+/*!40101 SET @OLD_COLLATION_CONNECTION=@@COLLATION_CONNECTION */;
+/*!40101 SET NAMES utf8 */;
 
-`_CREATE TABLE IF NOT EXISTS `kitchen_menu` (_`
-  `_`date` date NOT NULL,_`
-  `_`breakfast` varchar(1000) CHARACTER SET utf8 NOT NULL,_`
-  `_`lunch` varchar(1000) CHARACTER SET utf8 NOT NULL,_`
-  `_`supper` varchar(1000) CHARACTER SET utf8 NOT NULL,_`
-  `_`breakfast_info` varchar(1000) CHARACTER SET utf8 NOT NULL,_`
-  `_`lunch_info` varchar(1000) CHARACTER SET utf8 NOT NULL,_`
-  `_`supper_info` varchar(1000) CHARACTER SET utf8 NOT NULL,_`
-  `_`worker_name` varchar(50) CHARACTER SET utf8 NOT NULL,_`
-  `_PRIMARY KEY (`date`)_`
-`_) ENGINE=MyISAM DEFAULT CHARSET=latin1;_`
-
-
-`_INSERT INTO `kitchen_menu` (`date`, `breakfast`, `lunch`, `supper`, `breakfast_info`, `lunch_info`, `supper_info`, `worker_name`) VALUES_`
-`_('2016-10-12', 'Mannapuder;Võileib;Piimasupp', 'Kartul ja hakklihakaste;Kapsahautis;', 'Võileib;Hakklihasupp;', '150g mannat, veel mingisugusei asju väga mitu grammi jne...;üks viil musta leiba, 10g võid, 20g keeduvorsti;250ml piima, 100g makarone', '150g kartulit, 75g hakkliha, 100ml piima, jne...;120g kapsast, 50g hakkliha, jne...;', 'üks viil musta leiba, 10g võid, 20g keeduvorsti;60g hakkliha, 200ml vett, jne...;', 'Kitchen1'),_`
-`_('2016-10-13', 'Mannapuder;Võileib;Piimasupp', 'Kartul ja hakklihakaste;Kapsahautis;', 'Võileib;Hakklihasupp;', '150g mannat, veel mingisugusei asju väga mitu grammi jne...;üks viil musta leiba, 10g võid, 20g keeduvorsti;250ml piima, 100g makarone', '150g kartulit, 75g hakkliha, 100ml piima, jne...;120g kapsast, 50g hakkliha, jne...;', 'üks viil musta leiba, 10g võid, 20g keeduvorsti;60g hakkliha, 200ml vett, jne...;', 'Kitchen1'),_`
-`_('2016-10-14', 'Mannapuder;Võileib;Piimasupp', 'Kartul ja hakklihakaste;Kapsahautis;', 'Võileib;Hakklihasupp;', '150g mannat, veel mingisugusei asju väga mitu grammi jne...;üks viil musta leiba, 10g võid, 20g keeduvorsti;250ml piima, 100g makarone', '150g kartulit, 75g hakkliha, 100ml piima, jne...;120g kapsast, 50g hakkliha, jne...;', 'üks viil musta leiba, 10g võid, 20g keeduvorsti;60g hakkliha, 200ml vett, jne...;', 'Kitchen1'),_`
-`_('2016-10-15', 'Mannapuder;Võileib;Piimasupp', 'Kartul ja hakklihakaste;Kapsahautis;', 'Võileib;Hakklihasupp;', '150g mannat, veel mingisugusei asju väga mitu grammi jne...;üks viil musta leiba, 10g võid, 20g keeduvorsti;250ml piima, 100g makarone', '150g kartulit, 75g hakkliha, 100ml piima, jne...;120g kapsast, 50g hakkliha, jne...;', 'üks viil musta leiba, 10g võid, 20g keeduvorsti;60g hakkliha, 200ml vett, jne...;', 'Kitchen1');_`
-
-`_CREATE TABLE IF NOT EXISTS `order` (_`
-  `_`id` int(11) NOT NULL AUTO_INCREMENT,_`
-  `_`date` date NOT NULL,_`
-  `_`breakfast` varchar(100) NOT NULL,_`
-  `_`lunch` varchar(100) NOT NULL,_`
-  `_`supper` varchar(100) NOT NULL,_`
-  `_PRIMARY KEY (`id`),_`
-  `_UNIQUE KEY `date` (`date`)_`
-`_) ENGINE=MyISAM DEFAULT CHARSET=latin1 AUTO_INCREMENT=1 ;_`
+CREATE TABLE IF NOT EXISTS `kitchen_menu` (
+  `date` date NOT NULL,
+  `breakfast` varchar(1000) CHARACTER SET utf8 NOT NULL,
+  `lunch` varchar(1000) CHARACTER SET utf8 NOT NULL,
+  `supper` varchar(1000) CHARACTER SET utf8 NOT NULL,
+  `breakfast_info` varchar(1000) CHARACTER SET utf8 NOT NULL,
+  `lunch_info` varchar(1000) CHARACTER SET utf8 NOT NULL,
+  `supper_info` varchar(1000) CHARACTER SET utf8 NOT NULL,
+  `worker_name` varchar(50) CHARACTER SET utf8 NOT NULL,
+  PRIMARY KEY (`date`)
+) ENGINE=MyISAM DEFAULT CHARSET=latin1;
 
 
-`_CREATE TABLE IF NOT EXISTS `section_menu` (_`
-  `_`date` date NOT NULL,_`
-  `_`breakfast` varchar(100) NOT NULL,_`
-  `_`lunch` varchar(100) NOT NULL,_`
-  `_`supper` varchar(100) NOT NULL,_`
-  `_`username` varchar(100) NOT NULL,_`
-  `_PRIMARY KEY (`date`)_`
-`_) ENGINE=MyISAM DEFAULT CHARSET=latin1;_`
+INSERT INTO `kitchen_menu` (`date`, `breakfast`, `lunch`, `supper`, `breakfast_info`, `lunch_info`, `supper_info`, `worker_name`) VALUES
+('2016-10-12', 'Mannapuder;Võileib;Piimasupp', 'Kartul ja hakklihakaste;Kapsahautis;', 'Võileib;Hakklihasupp;', '150g mannat, veel mingisugusei asju väga mitu grammi jne...;üks viil musta leiba, 10g võid, 20g keeduvorsti;250ml piima, 100g makarone', '150g kartulit, 75g hakkliha, 100ml piima, jne...;120g kapsast, 50g hakkliha, jne...;', 'üks viil musta leiba, 10g võid, 20g keeduvorsti;60g hakkliha, 200ml vett, jne...;', 'Kitchen1'),
+('2016-10-13', 'Mannapuder;Võileib;Piimasupp', 'Kartul ja hakklihakaste;Kapsahautis;', 'Võileib;Hakklihasupp;', '150g mannat, veel mingisugusei asju väga mitu grammi jne...;üks viil musta leiba, 10g võid, 20g keeduvorsti;250ml piima, 100g makarone', '150g kartulit, 75g hakkliha, 100ml piima, jne...;120g kapsast, 50g hakkliha, jne...;', 'üks viil musta leiba, 10g võid, 20g keeduvorsti;60g hakkliha, 200ml vett, jne...;', 'Kitchen1'),
+('2016-10-14', 'Mannapuder;Võileib;Piimasupp', 'Kartul ja hakklihakaste;Kapsahautis;', 'Võileib;Hakklihasupp;', '150g mannat, veel mingisugusei asju väga mitu grammi jne...;üks viil musta leiba, 10g võid, 20g keeduvorsti;250ml piima, 100g makarone', '150g kartulit, 75g hakkliha, 100ml piima, jne...;120g kapsast, 50g hakkliha, jne...;', 'üks viil musta leiba, 10g võid, 20g keeduvorsti;60g hakkliha, 200ml vett, jne...;', 'Kitchen1'),
+('2016-10-15', 'Mannapuder;Võileib;Piimasupp', 'Kartul ja hakklihakaste;Kapsahautis;', 'Võileib;Hakklihasupp;', '150g mannat, veel mingisugusei asju väga mitu grammi jne...;üks viil musta leiba, 10g võid, 20g keeduvorsti;250ml piima, 100g makarone', '150g kartulit, 75g hakkliha, 100ml piima, jne...;120g kapsast, 50g hakkliha, jne...;', 'üks viil musta leiba, 10g võid, 20g keeduvorsti;60g hakkliha, 200ml vett, jne...;', 'Kitchen1');
+
+CREATE TABLE IF NOT EXISTS `order` (
+  `id` int(11) NOT NULL AUTO_INCREMENT,
+  `date` date NOT NULL,
+  `breakfast` varchar(100) NOT NULL,
+  `lunch` varchar(100) NOT NULL,
+  `supper` varchar(100) NOT NULL,
+  PRIMARY KEY (`id`),
+  UNIQUE KEY `date` (`date`)
+) ENGINE=MyISAM DEFAULT CHARSET=latin1 AUTO_INCREMENT=1 ;
 
 
-`_INSERT INTO `section_menu` (`date`, `breakfast`, `lunch`, `supper`, `username`) VALUES_`
-`_('2016-10-11', 'Piimasupp', 'Kapsahautis', 'Hakklihasupp', 'testtest');_`
+CREATE TABLE IF NOT EXISTS `section_menu` (
+  `date` date NOT NULL,
+  `breakfast` varchar(100) NOT NULL,
+  `lunch` varchar(100) NOT NULL,
+  `supper` varchar(100) NOT NULL,
+  `username` varchar(100) NOT NULL,
+  PRIMARY KEY (`date`)
+) ENGINE=MyISAM DEFAULT CHARSET=latin1;
 
 
-`_CREATE TABLE IF NOT EXISTS `user` (_`
-  `_`username` varchar(20) CHARACTER SET utf8 NOT NULL,_`
-  `_`email` varchar(40) CHARACTER SET utf8 NOT NULL,_`
-  `_`password` varchar(40) CHARACTER SET utf8 NOT NULL,_`
-  `_`role` varchar(20) CHARACTER SET utf8 NOT NULL COMMENT 'Admin, kitchen or hospital section worker',_`
-  `_PRIMARY KEY (`username`),_`
-  `_UNIQUE KEY `email` (`email`)_`
-`_) ENGINE=MyISAM DEFAULT CHARSET=latin1;_`
+INSERT INTO `section_menu` (`date`, `breakfast`, `lunch`, `supper`, `username`) VALUES
+('2016-10-11', 'Piimasupp', 'Kapsahautis', 'Hakklihasupp', 'testtest');
 
 
-`_INSERT INTO `user` (`username`, `email`, `password`, `role`) VALUES_`
-`_('testtest', 'test@test.test', '05a671c66aefea124cc08b76ea6d30bb', 'admin');_`
+CREATE TABLE IF NOT EXISTS `user` (
+  `username` varchar(20) CHARACTER SET utf8 NOT NULL,
+  `email` varchar(40) CHARACTER SET utf8 NOT NULL,
+  `password` varchar(40) CHARACTER SET utf8 NOT NULL,
+  `role` varchar(20) CHARACTER SET utf8 NOT NULL COMMENT 'Admin, kitchen or hospital section worker',
+  PRIMARY KEY (`username`),
+  UNIQUE KEY `email` (`email`)
+) ENGINE=MyISAM DEFAULT CHARSET=latin1;
 
-`_/*!40101 SET CHARACTER_SET_CLIENT=@OLD_CHARACTER_SET_CLIENT */;_`
-`_/*!40101 SET CHARACTER_SET_RESULTS=@OLD_CHARACTER_SET_RESULTS */;_`
-`_/*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;_`
+
+INSERT INTO `user` (`username`, `email`, `password`, `role`) VALUES
+('testtest', 'test@test.test', '05a671c66aefea124cc08b76ea6d30bb', 'admin');
+
+/*!40101 SET CHARACTER_SET_CLIENT=@OLD_CHARACTER_SET_CLIENT */;
+/*!40101 SET CHARACTER_SET_RESULTS=@OLD_CHARACTER_SET_RESULTS */;
+/*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
