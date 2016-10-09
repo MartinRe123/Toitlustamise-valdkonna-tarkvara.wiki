@@ -1,3 +1,6 @@
-_The tasks are estimated and the estimates are synchronised with customer. The project plan indicates what tasks are delivered in the subsequent iterations. There is a clear picture of what will be ready after the course finishes._
 
-* [Project plan - Scope](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/Project-plan#scope)
+* Scope is described in the [Project plan - Scope](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/Project-plan#scope). 
+* The tasks are divided into iterations. 
+* The tasks are synchronised with customer.
+* Every task is linked to the related issue in the issue tracker. 
+* Every issue is estimated and assigned.
