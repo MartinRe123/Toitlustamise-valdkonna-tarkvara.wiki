@@ -3,6 +3,7 @@ To deploy the application we used XAMPP software.
 ## Installing the XAMPP:
 1. Download XAMPP from [https://www.apachefriends.org/index.html](https://www.apachefriends.org/index.html)
 2. Install atleast Apache,MySQL server modules and phpMyAdmin Program Languages like shown below:
+
 ![](https://i.gyazo.com/cccd1f0234dd284f8810eb11af9a605f.png)
 
 ## Cloning the project to a temporary directory:
