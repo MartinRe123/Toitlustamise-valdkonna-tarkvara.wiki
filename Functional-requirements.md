@@ -44,6 +44,8 @@
 
    [**Use case 5 - choosing language**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-5-~-choosing-language)
 
+   [**View**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_View-~-changing-language)
+
 1. **The user should be able to read the "Abi" page, which describes the usage options of the application**
    1. The "Abi" page contains the following information (and with the following order):
       * A 4-5 sentences long introduction - who and for what reasons have created the application 
