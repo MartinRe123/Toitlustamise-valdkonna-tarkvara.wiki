@@ -40,7 +40,7 @@ To deploy the application we used XAMPP software.
 
 **Administrator username and password are both testtest**
 
-We also have a live demo `http://valgahaiglacatering.rf.gd/`
+We also have a live demo [http://valgahaiglacatering.rf.gd/](http://valgahaiglacatering.rf.gd/)
 
 
 ## SQL code:
