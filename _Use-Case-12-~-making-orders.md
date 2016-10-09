@@ -14,7 +14,9 @@
 **Alternative scenario(s):**
 
 ***a) The user does not make any choises***
+
 1. User clicks on "Saada tellimus" button without choosing any food.
+
 2. System displays a notification, that nothing has been selected.
 
 **Related issue:** [Making orders of meals] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/37)
