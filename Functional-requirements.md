@@ -113,6 +113,8 @@
 
    [**Use Case 11 - adding components to the menu meals**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-11-~-adding-detailed-components-to-the-menu-meals)
 
+   [**View**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_View-~-adding-detailed-components-to-a-certain-meal)
+
 1. **The Hospital Section worker should be able to make orders of meals from the kitchen**
    * The user chooses the most wanted meal by the patients of a certain hospital section
    * The user confirms the order by clicking the button "Saada tellimus"
