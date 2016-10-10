@@ -137,8 +137,10 @@
 
    [**Use Case 14 - adding comments to orders of meals**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-14-~-adding-comments-to-the-order)
 
+   [**View**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_View-~-add-comments-to-the-order)
+
 1. **The user should be able to see daily reports** 
-   * The user opens the "Raportid" section and sees [this] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_View-~-reports-page) view
+   * The user opens the "Raportid" section and is able to see the reports [this] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_View-~-reports-page) view
 
    [**Use case 15 - examing the reports**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-15-~-seeing-the-report)
 
