@@ -13,3 +13,4 @@
 * [Deleting, editing menus] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_View-~-deleting-and-editing-menus)
 * [Making orders of meals] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_View-~-making-orders-of-meals)
 * [Change order] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_View-~-change-order)
+* [Add comments to the order] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_View-~-add-comments-to-the-order)
