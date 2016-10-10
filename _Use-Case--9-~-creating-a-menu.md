@@ -20,7 +20,5 @@
 
 ***a) User likes to add another menu with different date ***
 1. User clicks on „Lisa veel üks menüü“ button
-2. System will add another menu form under the last menu form
-3. See main success scenario steps
 
 **Related issue:** [System to create kitchen menus] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/17)
