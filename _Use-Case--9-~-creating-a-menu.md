@@ -19,6 +19,7 @@
 **Alternative scenario:**
 
 ***a) User likes to add another menu with different date ***
+
 1. User clicks on „Lisa veel üks menüü“ button
 
 **Related issue:** [System to create kitchen menus] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/17)
