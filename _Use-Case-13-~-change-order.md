@@ -8,9 +8,10 @@
 
 **Success scenario:** 
 
-1. The user clicks the button "Muuda tellimust"
-2. The user is able to make changes of the order by selecting alternative meals at the menu
-3. The user clicks the button "Saada tellimus"
+1. The user clicks the button "Tellimus"
+2. The user clicks the button "Muuda tellimust"
+3. The user is able to make changes of the order by selecting alternative meals at the menu
+4. The user clicks the button "Saada tellimus"
 
 **Alternative scenario(s):**
 
