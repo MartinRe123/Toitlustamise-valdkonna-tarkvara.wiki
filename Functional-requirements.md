@@ -121,6 +121,8 @@
 
    [**Use Case 12 - making orders of meals**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-12-~-making-orders)
 
+   [**View**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_View-~-making-orders-of-meals)
+
 1. **The Hospital Section worker should be able to change the orders of meals from the kitchen**
    * The user clicks the button "Muuda tellimust"
    * The user clicks the button "Saada tellimus", when changes are done
