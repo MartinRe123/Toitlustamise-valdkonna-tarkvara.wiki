@@ -11,6 +11,7 @@
 * [Forgot password] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_View-~-forgot-password)
 * [Changing language view] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_View-~-changing-language)
 * [Deleting, editing menus] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_View-~-deleting-and-editing-menus)
+* [Add detailed components to a certain meal] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_View-~-adding-detailed-components-to-a-certain-meal)
 * [Making orders of meals] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_View-~-making-orders-of-meals)
 * [Change order] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_View-~-change-order)
 * [Add comments to the order] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_View-~-add-comments-to-the-order)
