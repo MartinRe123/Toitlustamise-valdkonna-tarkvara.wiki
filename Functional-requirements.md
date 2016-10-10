@@ -129,6 +129,8 @@
 
    [**Use Case 13 - changing orders of meals**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-13-~-change-order)
 
+   [**View**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_View-~-change-order)
+
 1. **The Hospital Section worker should be able to add comments to the order**
    * The user click the Button "Täpsusta tellimust"
    * The user should be able to write in free form some exceptions of the meals (for example a patient has some special needs, that it's impossible to specify by using the application's options)
