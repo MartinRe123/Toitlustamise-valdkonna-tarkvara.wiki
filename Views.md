@@ -10,6 +10,7 @@
 * [Register account] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_View-~-registering-account)
 * [Forgot password] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_View-~-forgot-password)
 * [Changing language view] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_View-~-changing-language)
+* [creating a menu] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_View-~-create-a-menu)
 * [Deleting, editing menus] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_View-~-deleting-and-editing-menus)
 * [Add detailed components to a certain meal] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_View-~-adding-detailed-components-to-a-certain-meal)
 * [Making orders of meals] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_View-~-making-orders-of-meals)
