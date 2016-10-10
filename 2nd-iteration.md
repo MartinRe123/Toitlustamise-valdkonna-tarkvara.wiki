@@ -5,6 +5,7 @@
 * [Continuous Integration](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_CI)
 * [Detailed requirements and views](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Detailed-requirements-and-views)
 * [Build process and deployment](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Build-process-and-deployment)
-
+* Updated [functional requirements] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/Functional-requirements)
+* Fixes in [non functional requirements] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/Non-functional-requirements)
 
 
