@@ -11,3 +11,4 @@
 * [Forgot password] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_View-~-forgot-password)
 * [Changing language view] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_View-~-changing-language)
 * [Deleting, editing menus] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_View-~-deleting-and-editing-menus)
+* [Making orders of meals] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_View-~-making-orders-of-meals)
