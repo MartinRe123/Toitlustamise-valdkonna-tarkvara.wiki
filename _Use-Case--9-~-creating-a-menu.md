@@ -9,20 +9,21 @@
 **Main success scenario:**
 
 *User clicks on „Lisa uus menüü“ button
-* System will display a new form  with fields
-* User inserts date of the menu in „kuupäev“ field
-* User inserts food choises under „hommikusöök“, „lõuna“, „õhtusöök“ fields. (breakfast, lunch, supper)
-* User clicks on button near the name of food (button with +) 
-* Small box appears and user inserts what the food contains
-* User clicks „valmis“ button and the menu is created
+* System will display a new form  with fields for breakfast, lunch and supper.
+* User selects date of the menu in „Kuupäev“ field.
+* User inserts food choises in food name box for „hommikusöök“, „lõunasöök“, „õhtusöök“ (breakfast, lunch, supper) and inserts info about what the food contains in a separate box near the food name box..
+* User clicks on button (button with +) near the last inserted food under brakfast/lunch/supper.
+* New fields (food name and info) appear under the last inserted food.
+* User inserts another food name and info in newly created fields.
+* User clicks „Valmis“ button and the menu is created and sent to database.
 
 **Alternative scenario:**
 
-***a) User likes to add another menu with different date***
+***a) User does not fill some/all fields***
 
-1. User clicks on „Lisa veel üks menüü“ button
-2. System will add another menu from under the last menu form
-3. See main success scenario steps
+1. User leaves some/all fields empty and clicks on "Valmis" button.
+2.1. System will display a notifiation, if all the fields are empty.
+2.2. System will save all the correctly inserted fields (both food name and info are filled) and ignores partially filled information.
 
 
 **Related issue:** [System to create kitchen menus] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/17)
