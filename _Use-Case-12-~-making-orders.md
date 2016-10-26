@@ -9,7 +9,7 @@
 **Success scenario:** 
 
 1. The user clicks the button "Tellimus"
-2. System displays different dates. (Ordering is possible only on displayed dates. Dates where order has been done, are also displayed, but with notifiation)
+2. System displays different dates. (Ordering is possible only on displayed dates. Dates where order has been done, are also displayed, but with notification)
 3. User selects a date.
 4. System directs user to a page where ordering can be completed for selected date.
 5. The user chooses foods for breakfast, lunch and supper. (Multiple choices can be made for each meal)
