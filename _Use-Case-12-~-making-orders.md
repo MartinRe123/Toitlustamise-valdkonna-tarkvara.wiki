@@ -9,14 +9,18 @@
 **Success scenario:** 
 
 1. The user clicks the button "Tellimus"
-2. The user chooses the wanted meals from the menu table by clicking the most suitable meal field.
-3. If the choice is final, the user clicks "Saada tellimus".
-4. System sends order to the database.
+2. System displays different dates. (Ordering is possible only on displayed dates. Dates where order has been done, are also displayed, but with notifiation)
+3. User selects a date.
+4. System directs user to a page where ordering can be completed for selected date.
+5. The user chooses foods for breakfast, lunch and supper. (Multiple choices can be made for each meal)
+6. If the choice is final, the user clicks "Saada tellimus".
+7. System sends order to the database.
 
 **Alternative scenario(s):**
 
-***a) There are no meals to choose***
+***a) There are no dates to choose***
 
-1. The user can see the table of meals, but there aren't any to choose, so there will be no progress to complete the activity
+1. The user clicks on the button "Tellimus".
+2. System cannot find any date, where ordering can be done and displays a notification, that kitchen has not uploaded any menus.
 
 **Related issue:** [Making orders of meals] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/37)
