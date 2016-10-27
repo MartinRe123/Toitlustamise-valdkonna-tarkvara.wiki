@@ -1,10 +1,10 @@
 **Functional requirements covered:**
 
-12. The Hospital Section worker should be able to make orders of meals from the kitchen
+12. The Section worker should be able to make orders of meals from the kitchen
 
-**Primary actor:** Hospital Section worker
+**Primary actor:** Section worker
 
-**Preconditions:** the user (Hospital Section worker) has logged in to the application
+**Preconditions:** the user (Section worker) has logged in to the application
 
 **Success scenario:** 
 
@@ -15,6 +15,6 @@
 
 **Alternative scenario(s):**
 
-* none (as only the button's "Saada tellimus" effectiveness matters at this point, anything else ise functional requirement number 12 alternative scenario)
+
 
 **Related issue:** [Making changes in orders] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/38)
