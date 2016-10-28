@@ -1,6 +1,6 @@
 * [Application](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Application)
 * [Build process](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/Build-process)
-* [Automated tests](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/Automated-tests)
+* [Automated tests](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Automated-tests)
 * [Release notes](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Release-notes-for-3rd-iteration)
 * [Other](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Other)
 
