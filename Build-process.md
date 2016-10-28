@@ -1,0 +1,1 @@
+_There is a documented procedure in place to build, deploy and test the application starting from a snapshot of the source code in the version control system. The procedure is reproducible. The build procedure is easy to use with minimal additional steps. The build process takes into account that in the build machine there could be a previous version of the application present._
