@@ -1,1 +1,3 @@
 _The functionality in the application covers all core use cases. The provided functionality is tested and works. User can access the delivered functionality and test it's behaviour with minimal additional assistance. The provided functionality is either bug-free or known bugs are registered in the issue tracker. The functionality provided by the system reflects what is indicated in the release notes._
+
+Write here what are our core use cases (for mentor so he could check that the functionalities are present and working)
