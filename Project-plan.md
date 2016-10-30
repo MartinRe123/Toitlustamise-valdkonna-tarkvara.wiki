@@ -83,6 +83,8 @@ We have created the list of all tasks we currently foresee need to be delivered 
 
 ##4th Iteration##
 
+* [Verifying non-functional requirements](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/58)
+* [Response to the peer review](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/59)
 * [Implementing the chat](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/16)
 * [View for reports](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/19)
 * [Pages fully translated](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/42)
