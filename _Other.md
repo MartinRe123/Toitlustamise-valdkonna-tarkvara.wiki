@@ -6,9 +6,10 @@ There is a CI environment present. The CI processes have been running throughout
 
 All requirements are identified, those completed during the course are all in their **final form**. Detailed requirements are in individual wiki pages. Detailed requirements are accessible from the overall requirements list. Requirements dealing with UI interactions are complemented with UI prototype.
 
-**Scope**
+**[Scope](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/Project-plan#scope)**
 
 There is a clear picture of what will be ready after the course finishes. The tasks for the last iteration are planned and assigned in the issue tracker.
+
 
 **Collaboration infrastructure** is in use on a regular basis. There are traces in the collaboration and development infrastructure about the work done. Namely:
 
