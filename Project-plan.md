@@ -70,7 +70,6 @@ We have created the list of all tasks we currently foresee need to be delivered 
 * [Creating a password changing option](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/14)
 * [System to create kitchen menus](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/17)
 * [Modifying kitchen menus](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/18)
-* [View for reports](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/19)
 * [Designing buttons](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/20)
 * [Adding detailed components to a certain meal](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/21)
 * [Making changes in orders](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/38)
@@ -87,6 +86,7 @@ We have created the list of all tasks we currently foresee need to be delivered 
 ##4th Iteration##
 
 * [Implementing the chat](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/16)
+* [View for reports](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/19)
 * [Pages fully translated](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/42)
 * [About page filled with info](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/40)
 * [Getting information from ESTER](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/29)
