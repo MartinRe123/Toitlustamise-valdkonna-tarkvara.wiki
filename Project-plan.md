@@ -92,4 +92,5 @@ We have created the list of all tasks we currently foresee need to be delivered 
 * [Getting information from ESTER](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/29)
 * [Writing tests for account procedures](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/30)
 * [All functionalities are covered with tests](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/32)
+* [Designing content tables](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/57)
 * [Final web design](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/35)
