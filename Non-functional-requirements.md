@@ -16,9 +16,8 @@
    1. 1280x1024
    1. 1920x1080
    1. 1440x900
-   1. 320x480
  
-We will test the application on mobile, tablet and PC.
+We will test the application on tablet and PC.
 
 * It is possible to use "Back" and "Forward" buttons to move from one page to another in the application
 
