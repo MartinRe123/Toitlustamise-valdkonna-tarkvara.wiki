@@ -81,13 +81,15 @@ We have created the list of all tasks we currently foresee need to be delivered 
 * [Deleting hospital section menus](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/26)
 * [Archive system for menus](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/27)
 * [Sorting system in archive](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/28)
-* [Writing tests for account procedures](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/30)
-* [Writing tests for procedures with menus ](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/31)
+* [Writing automated tests for 2 core use cases](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/31)
 
 
 ##4th Iteration##
 
 * [Implementing the chat](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/16)
+* [Pages fully translated](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/42)
+* [About page filled with info](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/40)
 * [Getting information from ESTER](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/29)
+* [Writing tests for account procedures](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/30)
 * [All functionalities are covered with tests](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/32)
 * [Final web design](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/35)
