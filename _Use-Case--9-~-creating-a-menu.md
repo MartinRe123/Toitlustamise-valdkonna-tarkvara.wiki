@@ -28,12 +28,17 @@
 2.2. System will save all the correctly inserted fields (both food name and info are filled) and ignores partially filled information (food without description).
 
 ***b) User likes to remove previously inserted food***
+
 1. User clears food name box and box for ingredients.
+
 2. User clicks „Salvesta menüü“ button and the menu is created and sent to database without the previously deleted food.
 
 ***c) Menu for selected date has already been created***
+
 1. User inserts all the necessary information to the menu form.
+
 2. User clicks on "Salvesta menüü" button.
+
 3. System notifies that menu for the selected date has already been created. 
 
 **Postconditions:**
