@@ -13,6 +13,7 @@
 2. Administrator enters password again to "Parool uuesti" field (Required field, value entered must be the same to "Parool" field).
 3. Administrator enters e-mail address to the "E-mail" field (Required, must be in correct e-mail format. Must be unique).
 4. Administrator selects a role for the new user account from the "Roll" dropdown menu (Admin, chef, or department. Default selection is Administrator).
+   
    a)If selected role is "Osakond" (department worker), then "Osakonna nimi" field (which is disabled otherwise) is       
    enabled and user can insert a department name into the field (new user represents that department). 
 5. Administrator clicks the button "Valmis".
