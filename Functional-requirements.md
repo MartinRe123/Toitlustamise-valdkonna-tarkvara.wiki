@@ -31,7 +31,9 @@
    [**View**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_View-~-forgot-password)
 
 1. **The user should be a able to change password**
-   * The user needs to enter the current password and a new password
+   * The user should be able to click the "Muuda parooli" button
+   * The user needs to enter the current password
+   * The user needs to enter the current password twice 
    * For submitting the changes, the button "Kinnita" needs to be clicked
 
    [**Use case 4 - change password**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-4-~-change-password) 
