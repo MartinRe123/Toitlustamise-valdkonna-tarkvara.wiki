@@ -44,7 +44,7 @@
    * The possible languages are Estonian, English and Russian
    * Every language is a button which has the country's flag colors on it
    * The buttons are located at the upper right of the screen
-   * The possibility of changing langauge is everywhere (from log in page to the main work process pages)
+   * The possibility of changing langauge is everywhere (starting from log in page to the main work process pages)
    * By clicking the a certain language button, all possible names in the application will be changed to the chosen language
 
    [**Use case 5 - choosing language**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-5-~-choosing-language)
@@ -54,14 +54,15 @@
 1. **The user should be able to read the "Abi" page, which describes the usage options of the application**
    1. The "Abi" page contains the following information (and with the following order):
       * A 4-5 sentences long introduction - who and for what reasons have created the application 
-      * Creating an account (Admin's account is created by default - password chosen by the Admin): 
-        * Admin creating an account for a Hospital Section Worker 
-        * Admin creating an account for a Kitchen Worker
+      * Creating an account (NB! Admin's account is created by default - password chosen by the Admin): 
+        * Admin being able to create an account for a Hospital Section Worker 
+        * Admin being able to create an account for a Kitchen Worker
       * Step by step logging in guide for different users (5-6 sentences estimated)
       * "Options of the buttons" guide (each one has a short description next to it)
-      * "Creating a menu" detailed description 
+      * "Making orders/menus" detailed description 
+      * "Entering a new menu" detailed description
       * "Reports" detailed description
-      * "Using the chat" detailed description
+      * "Using the chat" description
       * Possible exceptions/errors and finding solutions
 
    [**Use Case 6 - reading the About page**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-6-~-reading-the-About-page)
