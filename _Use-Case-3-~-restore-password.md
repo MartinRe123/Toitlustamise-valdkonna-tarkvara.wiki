@@ -25,4 +25,8 @@
 2. System detects that the e-mail is not used in registration before.
 3. System displays a message to the user.
 
+**Postconditions:**
+
+1. The password is changed.
+
 **Related issue:** [Creating a password restoring option] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/13)
