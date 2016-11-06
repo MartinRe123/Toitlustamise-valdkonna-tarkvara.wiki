@@ -109,7 +109,7 @@
  
    [**Use Case 11 - Being able to see orders of hospital sections**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-11-~-Being-able-to-see-orders-of-hospital-sections)
 
-   [**View**] ()
+   [**View**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_View-for-orders-of-departments)
 
 1. **The Hospital Section worker should be able to make orders of meals from the kitchen**
    * The user chooses the most wanted meal by the patients of a certain hospital section
