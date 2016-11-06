@@ -17,7 +17,7 @@
 
 **Alternative scenario(s):**
 
-***a)No information is found***
+***a) No information is found***
 
 1. The application can't get any data from database because orders do not meet the criteria of filtering.
 2. Notification is displayed.
