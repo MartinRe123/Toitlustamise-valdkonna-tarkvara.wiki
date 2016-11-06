@@ -107,7 +107,7 @@
    * The user should be able to click "Kõik tellimused" links, which are below different dates
    * After clicking a "Kõik tellimused" link, the user is directed to a page, where they can see the orders (meals, quantities, notes) of different hospital section 
  
-   [**Use Case 11 - Being able to see orders of hospital sections**] ()
+   [**Use Case 11 - Being able to see orders of hospital sections**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-11-~-Being-able-to-see-orders-of-hospital-sections)
 
    [**View**] ()
 
