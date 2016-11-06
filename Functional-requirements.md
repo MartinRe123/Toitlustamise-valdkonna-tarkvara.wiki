@@ -133,7 +133,7 @@
    * The user should be able to click the "Otsi" button to filter out all the reports of the selected time period 
    * The user should finally see the report(s) (menus with comments tabel and quantity of products table with the heading "Laost kuulub maha arvamiseks") of the certain time
 
-   [**Use case 15 - examing the reports**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-15-~-seeing-the-report)
+   [**Use case 14 - examing the reports**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-15-~-seeing-the-report)
 
    [**View**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_View-~-reports-page) 
 
