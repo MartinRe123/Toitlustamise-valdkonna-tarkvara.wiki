@@ -26,6 +26,7 @@
 **Postconditions:** 
 
 a) After successful login, user is directed to home page.
+
 b) After unsuccessful login form is displayed again.
 
 **Related issue:** [Create a log in page] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/2)
