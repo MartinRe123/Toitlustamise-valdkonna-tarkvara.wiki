@@ -12,6 +12,7 @@
    * The domain name of the application should be https://toit.valgahaigla.ee/
    * The username will be entered to the "Kasutajanimi"field
    * The password will be entered to the "Parool" field
+   * The user confirms their username and password by clicking the "Logi sisse" button
    
    [**Use Case 2 - logging in to the application**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-2-~-logging-in-to-the-application)
 
