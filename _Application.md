@@ -10,8 +10,6 @@ Account based use cases:
 Core functionalities use cases:
 * [Creating a menu](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case--9-~-creating-a-menu)
 * [Deleting, editing menus](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-10-~-deleting,-editing-menus)
-* [Adding detailed components to the menu meals](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-11-~-adding-detailed-components-to-the-menu-meals)
+* [Being able to see orders of hospital sections](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-11-~-Being-able-to-see-orders-of-hospital-sections)
 * [Making orders](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-12-~-making-orders)
 * [Change order](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-13-~-change-order)
-* [Adding comments to a order](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-14-~-adding-comments-to-the-order)
-* [Being able to see orders of hospital sections](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-11-~-Being-able-to-see-orders-of-hospital-sections)
