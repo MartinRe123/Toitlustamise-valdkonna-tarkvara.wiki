@@ -22,5 +22,8 @@
 1. The application can't get any data from database because orders do not meet the criteria of filtering.
 2. Notification is displayed.
 
+**Postconditions:**
 
-**Related issue:** [Getting information from ESTER] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/29)
+1. User stays on the same page during the filtering and printing process.
+
+**Related issue:** [Printing reports] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/64)
