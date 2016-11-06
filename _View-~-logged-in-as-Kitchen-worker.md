@@ -1,4 +1,1 @@
-![](http://puu.sh/s26sK/49d823abe9.jpg)
-
-Previous version:
-![](http://i63.tinypic.com/16lwsyd.png)
+![](http://puu.sh/s8HLi/95ba0ef881.jpg)
