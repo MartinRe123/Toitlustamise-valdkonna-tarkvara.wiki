@@ -29,7 +29,7 @@ To deploy the application we used XAMPP software.
 
 ![](https://i.gyazo.com/28585b6c6ef75f12711eb9383758926d.png)
 
-* Into the SQL copy and paste(1) the code that can be found here [http://pastebin.com/7V60psZy](http://pastebin.com/7V60psZy). Then press Mine/Go(2)
+* Into the SQL copy and paste(1) the code that can be found here [http://pastebin.com/DuqNgKbW](http://pastebin.com/DuqNgKbW). Then press Mine/Go(2)
 
 ![](https://i.gyazo.com/2b26bd634ae32512fee1e72faff7acd2.png)
 
