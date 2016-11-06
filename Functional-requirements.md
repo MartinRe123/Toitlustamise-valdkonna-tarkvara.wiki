@@ -1,7 +1,8 @@
 1. **The user Admin should be able to create accounts for Kitchen workers and Hospital Section workers**
    * The Admin should be able to click the button "Registreerimine" and then fill in the necessary fields
-   * The username contains only letters and numbers and the password must be at least 8 characters long
-   * The password should be entered twice
+   * The Admin should be able to choose the role of the user and if the user is Hospital Section, then Admin should be        able to type the name of the section
+   * The username contains only letters and numbers
+   * The password must be at least 8 characters long
 
    [**Use Case 1 - registering an account**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-1-~-registering-an-account)   
 
