@@ -21,6 +21,7 @@
 1. User sends a message, but the potential receiver doesn't receive it
 
 **Postconditions:**
+
 1. Message is sent to the selected user.
 2. The selected user receives the message.
 3. Chat messages is shown in the message window.
