@@ -101,7 +101,7 @@
 
    [**View**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_View-~-deleting-and-editing-menus)
 
-1. ** The kitchen worker should be able to see the orders of different hospital sections**
+1. **The kitchen worker should be able to see the orders of different hospital sections**
    * The user should be able to click the "Menüüd ja tellimused" button
    * On the page, where the user is directed after clicking the "Menüüd ja tellimused" button, are links of orders, named "Kõik tellimused"
    * The user should be able to click "Kõik tellimused" links, which are below different dates
