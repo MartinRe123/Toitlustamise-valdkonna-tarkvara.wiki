@@ -76,7 +76,7 @@
 
    [**View**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_View-~-chat-page)
 
-1. **The user should be able to print out a report or multiple reports
+1. **The user should be able to print out a report or multiple reports**
    * The user should be able to click the "Prindi" button
    * The system prints out the report what is currently being observed or all the reports, which are filtered out by date
    
