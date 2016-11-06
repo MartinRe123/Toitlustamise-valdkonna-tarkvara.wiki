@@ -45,10 +45,17 @@ To deploy the application we used XAMPP software.
 
 ![](https://i.gyazo.com/a1b0cb45025ac58153d233a0e60e0da1.png)
 
+**For testing we have following users created (password and username are the same):**
+* administraator
+* kokktest
+* osakond1
+* osakond2
+* osakond3
 
-**Administrator username and password are both testtest**
 
 We also have a live demo [http://valgahaiglacatering.rf.gd/](http://valgahaiglacatering.rf.gd/)
+
+
 
 
 ## Previous SQL codes:
