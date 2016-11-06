@@ -9,7 +9,7 @@
 **Success scenario:** 
 
 1. The user clicks the button "Menüüd ja tellimused"
-2. The selects a date and clicks on the selected date (link must say, that the menu is already created for that date, otherwise user will be directed to menu creation page).
+2. The selects a date and clicks on the selected date (Today and future dates are only displayed. Link must say, that the menu is already created for that date, otherwise user will be directed to menu creation page).
 3. User directed to a page where all the info about the selected order is displayed. 
 4. User clicks on "Muuda tellimust" link.
 5. User is directed to a page where all the previously selected foods with quantites are already been inserted to the form.
