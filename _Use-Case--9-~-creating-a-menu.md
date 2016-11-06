@@ -22,8 +22,10 @@
 ***a) User does not fill some/all fields***
 
 1. User leaves some/all fields empty and clicks on "Valmis" button.
+
 2.1. System will display a notifiation, if all the fields are empty.
-2.2. System will save all the correctly inserted fields (both food name and info are filled) and ignores partially filled information.
+
+2.2. System will save all the correctly inserted fields (both food name and info are filled) and ignores partially filled information (food without description).
 
 
 **Related issue:** [System to create kitchen menus] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/17)
