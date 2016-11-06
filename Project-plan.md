@@ -87,6 +87,7 @@ We have created the list of all tasks we currently foresee need to be delivered 
 * [Response to the peer review](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/59)
 * [Implementing the chat](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/16)
 * [View for reports](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/19)
+* [Printing reports](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/64)
 * [Pages fully translated](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/42)
 * [About page filled with info](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/40)
 * [Writing tests for account procedures](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/30)
