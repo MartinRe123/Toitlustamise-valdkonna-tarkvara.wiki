@@ -111,6 +111,16 @@
 
    [**View**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_View-~-adding-detailed-components-to-a-certain-meal)
 
+1. ** The kitchen worker should be able to see the orders of different hospital sections**
+   * The user should be able to click the "Menüüd ja tellimused" button
+   * On the page, where the user is directed after clicking the "Menüüd ja tellimused" button, are links of orders, named "Kõik tellimused"
+   * The user should be able to click "Kõik tellimused" links, which are below different dates
+   * After clicking a "Kõik tellimused" link, the user is directed to a page, where they can see the orders (meals, quantities, notes) of different hospital section 
+ 
+   [**Use Case 11 - Being able to see orders of hospital sections**] ()
+
+   [**View**] ()
+
 1. **The Hospital Section worker should be able to make orders of meals from the kitchen**
    * The user chooses the most wanted meal by the patients of a certain hospital section
    * The user confirms the order by clicking the button "Saada tellimus"
