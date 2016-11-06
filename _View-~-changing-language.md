@@ -1,1 +1,1 @@
-![](http://i64.tinypic.com/24511k1.png)
+![](http://puu.sh/s8HZB/70c81f8ebd.jpg)
