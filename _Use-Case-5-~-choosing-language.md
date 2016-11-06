@@ -4,15 +4,17 @@
 
 **Primary actor:** application's user - Admin, Kitchen worker or Hospital Section worker
 
-**Preconditions:** the application's user is on the https://toit.valgahaigla.ee/ page (logging in not necessary) or has logged in 
+**Preconditions:** User is on one of the many pages of the application while logged in or on login page while logged out. 
 
 **Success scenario:** 
 
-1. The user clicks one of the language buttons located at the upper right section of the screen
-2. Every word (including the words on buttons) changes to the chosen language one 
+1. User clicks one of the language buttons located at the upper right section of the screen (page header).
+2. Every word (including the words on buttons) will be displayed in selected language.
 
-**Alternative scenario(s):**
+**Postconditions:**
 
-* none (the lanaguage change will be successfull or there's a flaw at the application's system)
+a) If user is logged out, then he/she is directed back to the login page.
+
+b) If user is logged in, then he/she is directed to home page.
 
 **Related issue:** [Create a language changing option] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/15)
