@@ -23,4 +23,12 @@
 3. System detects that the "Password"/"Uus parool uuesti" field contains wrong password.
 4. System notifies the user.
 
+***b) User leaves fields "Praegune parool" , "Uus parool" and "Uus parool uuesti" empty.***
+
+1. The user doesn't insert passwords into any of the three fields.
+2. System detects that the fields are left empty.
+3. System notifies the user.
+
+**Postconditions**
+
 **Related issue:** [Create a password changing option] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/14)
