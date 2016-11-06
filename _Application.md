@@ -14,3 +14,4 @@ Core functionalities use cases:
 * [Making orders](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-12-~-making-orders)
 * [Change order](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-13-~-change-order)
 * [Adding comments to a order](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-14-~-adding-comments-to-the-order)
+* [Being able to see orders of hospital sections](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-11-~-Being-able-to-see-orders-of-hospital-sections)
