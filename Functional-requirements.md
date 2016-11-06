@@ -101,16 +101,6 @@
 
    [**View**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_View-~-deleting-and-editing-menus)
 
-1. **The Kitchen workers should be able to add detailed components to a certain meal (breakfast, lunch, supper) according to a certain day**
-   * There should be two columns: name (the component's name) and amount (by grams only, otherwise and exception will be thrown)
-   * The user can type multiple lines of components
-   * The application will calculate the whole amount of components and adisplay the number at the end of the components list 
-   * The calculated sum should also be sent to the report page (see functionality number 15)
-
-   [**Use Case 11 - adding components to the menu meals**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-11-~-adding-detailed-components-to-the-menu-meals)
-
-   [**View**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_View-~-adding-detailed-components-to-a-certain-meal)
-
 1. ** The kitchen worker should be able to see the orders of different hospital sections**
    * The user should be able to click the "Menüüd ja tellimused" button
    * On the page, where the user is directed after clicking the "Menüüd ja tellimused" button, are links of orders, named "Kõik tellimused"
