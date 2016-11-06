@@ -23,6 +23,7 @@
    * The user should be able to: 
      * click "Unustasin parooli" button to be able to enter their e-mail
      * enter their e-mail to the "E-mail" field
+     * click "Saada uus parool" button to receive a new password
    * The application should send an e-mail with a randomly generated new password
 
    [**Use case 3 - restore password**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-3-~-restore-password)
