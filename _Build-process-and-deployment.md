@@ -11,6 +11,12 @@ To deploy the application we used XAMPP software.
 2. Move to temporary directory
 3. Clone the repository `git clone https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara.git`
 
+###Or if you already have the project:
+1. Open cmd
+2. Go to the project directory
+3. Update the code with `git pull`
+
+
 ## Moving the files into the XAMPP directory:
 1. Run the XAMPP control panel and select explorer
 ![](https://i.gyazo.com/64bc0f4c5cec3360978de3d5ae4a3261.png)
