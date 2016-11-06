@@ -48,7 +48,7 @@
 
 1. After success (main success scenario), user will be directed to "Menüüd ja tellimused" page.
 
-2. After failure (alternative scenarios b and c), user will remain on the same page and can fix all the mistakes.
+2. After failure (alternative scenarios b and c), user will remain on the same page and is allowed to fix all the mistakes.
 
 
 **Related issue:** [Making orders of meals] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/37)
