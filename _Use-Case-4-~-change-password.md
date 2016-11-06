@@ -23,7 +23,7 @@
 4. System notifies the user.
 
 
-**Postconditions: **
+**Postconditions:**
 1. User password will be changed in the database.
 2. User will be redirected to a page that confirms successful password change.
 
