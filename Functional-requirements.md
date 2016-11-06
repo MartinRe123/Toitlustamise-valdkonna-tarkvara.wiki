@@ -121,7 +121,7 @@
 
 1. **The Hospital Section worker should be able to change or delete the orders of meals from the kitchen**
    * The user clicks the button "Muuda tellimust"
-   * The user clicks the button "Saad", when changes are done
+   * The user clicks the button "Kustuta tellimus", when changes are done
 
    [**Use Case 13 - changing orders of meals**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-13-~-change-order)
 
