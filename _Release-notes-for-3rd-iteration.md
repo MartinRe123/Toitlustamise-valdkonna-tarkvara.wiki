@@ -10,3 +10,5 @@
 [Issue #66] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/66)
 [Issue #60] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/60)
 [Issue #42] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/42)
+
+**Live demo:** [http://valgahaiglacatering.rf.gd/](http://valgahaiglacatering.rf.gd/)
