@@ -76,23 +76,13 @@
 
    [**View**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_View-~-chat-page)
 
-1. **The application should get the number of patients and special specifications if the patients (needs pured meal, is diabetic) from [ESTER] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_What-is-ESTER%3F) for calculating the whole amount of meals of a certain day**
-   * The application processes through all the patients data from ESTER and if the patient is marked at the hospital today (the date of the today's day matches) then a patient will be counted as +1 to the menu page first section
-     * Next the application processes the ESTER's data to find out what kind of meal the patient needs:
-       * If the patient is male and no  special needs, then +1 to "TAVA M" box
-       * If the patient is female and no special needs, then +1 to "Tava N" box
-       * If the patient is male and has special needs, then +1 to one of the following according to ESTER's data:
-         * "SUHKRU V M" - String "suhkruvaba" at ESTER's data
-         * "PÜR M" - String "püreeritud" at ESTER's data 
-         * "2800 CAL" - String "2800 kalorit" at ESTER's data
-       * If the patient is female and has special needs, then +1 to one of the following according to ESTER's data:
-         * "SUHKRU V N" - String "suhkruvaba" at ESTER's data
-         * "PÜR N" - String "püreeritud" at ESTER's data 
-         * "2800 CAL" - String "2800 kalorit" at ESTER's data
+1. **The user should be able to print out a report or multiple reports
+   * The user should be able to click the "Prindi" button
+   * The system prints out the report what is currently being observed or all the reports, which are filtered out by date
    
-   [**Use case 8 - making automated calculations from ESTER**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case--8-~-making-automated-calculations-from-ESTER)
+   [**Use case 8 - printing option**] ()
 
-   **NB!** View cannot be provided for this functionality.
+   [**View**] ()
 
 1. **The Kitchen worker should be able to create kitchen menus**
    * The menus should contain information about the foods that are served in kitchen at specific days
