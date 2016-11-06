@@ -6,11 +6,11 @@
 
 **Preconditions:** The user is logged in.
 
-**Success scenario:*
+**Success scenario:**
 
 1. User clicks on chat button.
-2. Small popup window appears on the screen.
-3. User selects another user who will receive the message.
+2. Small popup window appears right-botton on the screen.
+3. User selects another user who will receive the message from contacts table on the left.
 4. User inserts message to the message field.
 5. User presses ENTER button to send the message.
 
@@ -20,5 +20,10 @@
 
 1. User sends a message, but the potential receiver doesn't receive it
 
+**Postconditions:**
+1. Message is sent to the selected user.
+2. The selected user receives the message.
+3. Chat messages is shown in the message window.
+4. Messages are saved.
 
 **Related issue:** [Implement the chat] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/16)
