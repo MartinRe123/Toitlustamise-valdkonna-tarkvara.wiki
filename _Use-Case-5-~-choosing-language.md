@@ -9,12 +9,13 @@
 **Success scenario:** 
 
 1. User clicks one of the language buttons located at the upper right section of the screen (page header).
-2. Every word (including the words on buttons) will be displayed in selected language.
+2.1. If user is logged out, then he/she is directed back to the login page.
+2.2. If user is logged in, then he/she is directed to home page.
 
-**Postconditions:**
 
-a) If user is logged out, then he/she is directed back to the login page.
+**Postconditions:** 
 
-b) If user is logged in, then he/she is directed to home page.
+1. Every word (including the words on buttons) will be displayed in selected language.
+
 
 **Related issue:** [Create a language changing option] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/15)
