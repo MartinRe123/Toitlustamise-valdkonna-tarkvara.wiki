@@ -9,10 +9,7 @@
 **Success scenario:** 
 
 1. User clicks one of the language buttons located at the upper right section of the screen (page header).
-
-  2.1. If user is logged out, then he/she is directed back to the login page.
-
-  2.2. If user is logged in, then he/she is directed to home page.
+2. If user is logged out, then he/she is directed back to the login page. If user is logged in, then he/she is directed to home page.
 
 
 **Postconditions:** 
