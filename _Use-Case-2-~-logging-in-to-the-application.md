@@ -24,6 +24,7 @@
 3. System displays a notification to user.
 
 **Postconditions:** 
+
 a) After successful login, user is directed to home page.
 b) After unsuccessful login form is displayed again.
 
