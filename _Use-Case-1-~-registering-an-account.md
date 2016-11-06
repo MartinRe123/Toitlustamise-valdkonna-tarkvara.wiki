@@ -42,6 +42,6 @@
 2. System clears all the fields.
 3. User starts inserting information from beginning.
 
-**Postcondition:** Inserted information is saved to the database and new user account has been created. User "Admin" will be directed to page where a message about successful registration is displayed.
+**Postconditions:** Inserted information is saved to the database and new user account has been created. User "Admin" will be directed to page where a message about successful registration is displayed.
 
 **Related issue:** [Create an account registering possibilty by the user Admin] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/12)
