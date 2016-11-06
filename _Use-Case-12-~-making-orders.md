@@ -13,7 +13,7 @@
 3. User selects a date and clicks on it.
 4. System directs user to a page where ordering can be completed for selected date.
 5. User can see what every food contains by holding cursor on corresponding foods name, a small box will appear with information about that food.
-6. The user chooses foods for breakfast and/or lunch and/or supper by clicking on corresponding checkboxes (Multiple choices can be made for each meal and atleast one meal must be chosen). A textbox for quantity appears near the activated checkbox and user inserts the quantity of selected food there.
+6. The user chooses foods for breakfast and/or lunch and/or supper by clicking on corresponding checkboxes (Multiple choices can be made for each meal and atleast one meal must be chosen). A textbox for quantity appears near the activated checkbox and user inserts the quantity of selected food there (default value 1).
 7. If user likes to specify something, then he/she can leave a comment in the "Lisamärkused" section.
 8. If the food choice is final, the user clicks "Saada tellimus" button.
 9. System sends order to the database.
