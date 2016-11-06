@@ -127,13 +127,6 @@
 
    [**View**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_View-~-change-order)
 
-1. **The Hospital Section worker should be able to add comments to the order**
-   * The user should be able to write in free form to the "Lisamärkused" field some exceptions of the meals (for example a patient has some special needs, that it's impossible to specify by using the application's options)
-
-   [**Use Case 14 - adding comments to orders of meals**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-14-~-adding-comments-to-the-order)
-
-   [**View**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_View-~-add-comments-to-the-order)
-
 1. **The user should be able to see daily reports** 
    * The user clicks the "Raportid" button 
    * From the opened page tse user should be able to set the starting and end date
