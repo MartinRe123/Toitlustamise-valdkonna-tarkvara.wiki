@@ -31,7 +31,7 @@
 
 **Postconditions**
 
-1.User password will be changed in the database.
-2.User will be redirected to a page that confirms successful password change.
+1. User password will be changed in the database.
+2. User will be redirected to a page that confirms successful password change.
 
 **Related issue:** [Create a password changing option] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/14)
