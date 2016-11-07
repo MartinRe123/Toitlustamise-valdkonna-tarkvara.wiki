@@ -9,7 +9,7 @@ Tests cover use cases:
 
 Tests only work in localhost, guide on how to run in localhost can be found [here](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Build-process-and-deployment).
 
-For first test it is mandatory that user has not logged in on localhost.  For second test user has to be logged in. User will also remain logged in after first test, therefore second test can be run after first test.
+For first test it is mandatory that user has not logged in on localhost.  For second test user has to be logged in. User will also remain logged in after first test, therefore second test can be run after first test. Also it is needed that the first test has been run before running the second test.
 
 To reproduce the tests it is needed to delete the existing menu and order.
 * Select the date (2017-01-30) 
