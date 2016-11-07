@@ -29,4 +29,4 @@ _Release notes for the iteration are present. Reading the requirements gives inp
 
 **Live demo:** [http://valgahaiglacatering.rf.gd/](http://valgahaiglacatering.rf.gd/)
 
-**2nd iteration**[Release notes] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Release-notes)
+**2nd iteration** [Release notes] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Release-notes)
