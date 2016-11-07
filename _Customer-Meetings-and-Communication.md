@@ -16,6 +16,24 @@
 **Conclusion**
 * Received specifications for the previously sent list (see 1st Communication by E-mail)
 
+# 3rd Communication by E-mail (21.10.16)
+
+**Participants:** Customer, Martin
+
+**Time:** 11:05
+
+**Conclusion**
+* Received answers for specification questions
+
+# 4th Communication by E-mail (28.10.16)
+
+**Participants:** Customer, Martin
+
+**Time:** 14:25
+
+**Conclusion**
+* Received answers for specification questions
+
 # 1st Meeting (05.09.16)
 
 **Participants:** Customer, Customer's colleague, Martin
