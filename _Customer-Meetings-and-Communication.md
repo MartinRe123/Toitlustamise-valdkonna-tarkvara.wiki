@@ -77,7 +77,7 @@
 * Discussion about how to mark the number of patients if ESTER would not be an option anymore
 
 **Conclusion** 
-* Customer was content about the existing application and views
+* Customer was satisfied about the existing application and views
 * Getting data from ESTER would be too complicate to make it during this work process
 * Report page and Archieve page would have been vary, so only Reports page stayed
 * The number of patients should be possible to enter by a number as ESTER is not an option anymore
