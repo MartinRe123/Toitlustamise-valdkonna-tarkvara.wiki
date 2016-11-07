@@ -41,6 +41,6 @@ _Release notes for the iteration are present. Reading the requirements gives inp
 * Pages not fully translated - [Issue #42] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/42)
 * Inserting invalid date in kitchen menu - [Issue #67] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/67)
 
-**Live demo:** [http://valgahaiglacatering.rf.gd/](http://valgahaiglacatering.rf.gd/)
+**Live demo: (We recommend to use localhost for testing, live demo server may throw php errors (database connection related) which are not directly caused by our project)** [http://valgahaiglacatering.rf.gd/](http://valgahaiglacatering.rf.gd/)
 
 **2nd iteration** [Release notes] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Release-notes)
