@@ -5,16 +5,17 @@ _Release notes for the iteration are present. Reading the requirements gives inp
 **Core functionalities:**
 * Creating a menu - [Use case 9] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case--9-~-creating-a-menu)
 * Making orders - [Use case 12] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-12-~-making-orders)
-
-**Other functionalities:**
-
-* Password changing ability - [Use case 4] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-4-~-change-password)
 * Editing and deleting menus - [Use case 10] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-10-~-deleting,-editing-menus)
 * Ability to see orders of hospital sections - [Use case 11] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-11-~-Being-able-to-see-orders-of-hospital-sections)
 * Changing orders - [Use case 13] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-13-~-change-order)
 
-* Added logo and improved design
-* Added [pop-up notifications] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Pop-up-notification-example)
+**Other functionalities:**
+
+* Password changing ability - [Use case 4] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-4-~-change-password)
+
+
+**Added logo and improved design**
+**Added [pop-up notifications] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Pop-up-notification-example)**
 
 **Bugs fixed:**
 
