@@ -28,6 +28,7 @@ _Release notes for the iteration are present. Reading the requirements gives inp
 * Error message on entering wrong current password is invalid - [Issue #66] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/66)
 * Header's and footer's width, ingredients box width - [Issue #60] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/60)
 * Pages not fully translated - [Issue #42] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/42)
+* Inserting invalid date in kitchen menu - [Issue #67] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/67)
 
 **Live demo:** [http://valgahaiglacatering.rf.gd/](http://valgahaiglacatering.rf.gd/)
 
