@@ -15,7 +15,7 @@ _Release notes for the iteration are present. Reading the requirements gives inp
 
 **Other additions:**
 
-* Added logo and improved design*
+* Added logo and improved design
 * Added [pop-up notifications] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Pop-up-notification-example)
 
 **Bugs fixed:**
