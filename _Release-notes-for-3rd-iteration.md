@@ -2,19 +2,23 @@ _Release notes for the iteration are present. Reading the requirements gives inp
 
 **The following features were added:**
 
-* Password changing ability - [Use case 4] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-4-~-change-password)
+**Core functionalities:**
 * Creating a menu - [Use case 9] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case--9-~-creating-a-menu)
+* Making orders - [Use case 12] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-12-~-making-orders)
+
+**Other functionalities:**
+
+* Password changing ability - [Use case 4] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-4-~-change-password)
 * Editing and deleting menus - [Use case 10] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-10-~-deleting,-editing-menus)
 * Ability to see orders of hospital sections - [Use case 11] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-11-~-Being-able-to-see-orders-of-hospital-sections)
-* Making orders - [Use case 12] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-12-~-making-orders)
 * Changing orders - [Use case 13] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-13-~-change-order)
 
 * Added logo and improved design
-* Added [pop-up notifications] ()
+* Added [pop-up notifications] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Pop-up-notification-example)
 
 **Bugs fixed:**
 
-* Fixed a bug, where user could create orders without clicking on checkboxes - [Issue #43 (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/43)
+* Fixed a bug, where user could create orders without clicking on checkboxes - [Issue #43] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/43)
 * Fixed a bug, where user could create orders without adding a quantity for selected foods - [Issue #44] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/44)
 
 **Remaining issues:**
