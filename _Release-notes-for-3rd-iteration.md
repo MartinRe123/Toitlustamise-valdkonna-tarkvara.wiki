@@ -23,6 +23,17 @@ _Release notes for the iteration are present. Reading the requirements gives inp
 * Fixed a bug, where user could create orders without clicking on checkboxes - [Issue #43] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/43)
 * Fixed a bug, where user could create orders without adding a quantity for selected foods - [Issue #44] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/44)
 
+* Error while creating kitchen menus - [Issue #46] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/46)
+
+* Registration page is missing label for e-mail field - [Issue #50] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/50)
+
+* Site should be in Estonian by default - [Issue #53] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/53)
+
+* Kitchen menu editing is broken - [Issue #61] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/61)
+
+* Bugs with changing password - [Issue #63] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/63)
+
+
 **Remaining issues:**
 
 * Error message on entering wrong current password is invalid - [Issue #66] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/66)
