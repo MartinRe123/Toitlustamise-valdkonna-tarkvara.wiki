@@ -2,17 +2,25 @@ _Release notes for the iteration are present. Reading the requirements gives inp
 
 **The following features were added:**
 
-* Password changing ability [Use case 4] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-4-~-change-password)
-* [Use case 9] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case--9-~-creating-a-menu)
-* [Use case 10] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-10-~-deleting,-editing-menus)
-* [Use case 11] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-11-~-Being-able-to-see-orders-of-hospital-sections)
-* [Use case 12] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-12-~-making-orders)
-* [Use case 13] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-13-~-change-order)
+* Password changing ability - [Use case 4] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-4-~-change-password)
+* Creating a menu - [Use case 9] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case--9-~-creating-a-menu)
+* Editing and deleting menus - [Use case 10] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-10-~-deleting,-editing-menus)
+* Ability to see orders of hospital sections - [Use case 11] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-11-~-Being-able-to-see-orders-of-hospital-sections)
+* Making orders - [Use case 12] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-12-~-making-orders)
+* Changing orders - [Use case 13] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-13-~-change-order)
 
-**Known bugs:**
+* Added logo and improved design
+* Added [pop-up notifications] ()
 
-[Issue #66] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/66)
-[Issue #60] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/60)
-[Issue #42] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/42)
+**Bugs fixed:**
+
+* Fixed a bug, where user could create orders without clicking on checkboxes - [Issue #43 (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/43)
+* Fixed a bug, where user could create orders without adding a quantity for selected foods - [Issue #44] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/44)
+
+**Remaining issues:**
+
+* Error message on entering wrong current password is invalid - [Issue #66] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/66)
+* Header's and footer's width, ingredients box width - [Issue #60] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/60)
+* Pages not fully translated - [Issue #42] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/42)
 
 **Live demo:** [http://valgahaiglacatering.rf.gd/](http://valgahaiglacatering.rf.gd/)
