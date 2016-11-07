@@ -13,9 +13,9 @@ _Release notes for the iteration are present. Reading the requirements gives inp
 
 * Password changing ability - [Use case 4] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-4-~-change-password)
 
-
-**Added logo and improved design**
-**Added [pop-up notifications] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Pop-up-notification-example)**
+**Other additions:**
+*Added logo and improved design*
+*Added [pop-up notifications] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Pop-up-notification-example)
 
 **Bugs fixed:**
 
