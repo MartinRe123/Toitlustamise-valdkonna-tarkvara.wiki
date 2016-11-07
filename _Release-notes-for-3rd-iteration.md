@@ -1,5 +1,5 @@
 **The following features were added:**
-*Core functionalities:
+*Core functionalities:*
 
    * [Use case 4] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-4-~-change-password)
    * [Use case 9] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case--9-~-creating-a-menu)
