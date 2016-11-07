@@ -85,7 +85,7 @@
    
    [**Use case 8 - printing option**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-8-~-printing-out-report(s))
 
-   [**View**] ()
+   See the **view** at Functional requirement number 14
 
 1. **The Kitchen worker should be able to create kitchen menus**
    * The menus should contain information about the foods that are served in kitchen at specific days
