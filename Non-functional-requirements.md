@@ -9,14 +9,13 @@
 
 
 * The application should have 100% of the functionalities with the most common window sizes:
-   1. 1366x768 (pixels)
-   1. 1024x768
-   1. 1280x800
-   1. 768x1024
-   1. 1280x1024
-   1. 1920x1080
+   1. 1920x1080 (pixels)
    1. 1440x900
- 
+   1. 1366x768 
+   1. 1280x1024
+   1. 1280x800
+   1. 1024x768 
+   
 We will test the application on tablet and PC.
 
 * It is possible to use "Back" and "Forward" buttons to move from one page to another in the application
