@@ -1,0 +1,1 @@
+If your project was reviewed during a peer review, then analyze the review and post a response to the review in your wiki. The deadline is along with the 4th iteration deadline. Note that you will also get points from responding to the review, so even if you did not find time to create a review yourself you can still be awarded with bonus points from the response.
