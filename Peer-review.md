@@ -1,4 +1,4 @@
-## Peer review for **Kaardirakendus regilaulude andmebaasile**
+## Kaardirakendus regilaulude andmebaasile
 
 ### Code review
 
