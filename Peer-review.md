@@ -3,9 +3,9 @@
 ### Code review
 
 We pulled the code from the source code repository, built it and analyzed the source code. Listed the bugs and other we found.
-* ...
-* ....
-* .....
+* Design issue: 
+   * apparently some encoding problem, doesn't show the letters 'õ', 'ä', 'ö', 'ü' properly in the search page and result page, but no problems in the map view. When using [http://www.folklore.ee/regilaul/andmebaas](http://www.folklore.ee/regilaul/andmebaas/) there is no problem.
+  * when the button “Salvesta kaart” is clicked at the map page, then a ZIP-file will be downloaded, where is .csv-file and there occurs the same problem.
 
 
 ### Installation test
@@ -19,6 +19,6 @@ We listed the problems we faced when installing the project and proposed solutio
 
 We read the requirements of the project and checked the functionality of the application. 
 * The button **Kuva kaardil**  (according to _Use Case UC-1: Generating and viewing the map_) is actually **Näita kaardil** in the application.
-* The letters 'õ', 'ä', 'ö', 'ü are shown as 
-http://www.folklore.ee/regilaul/andmebaas/ 
-* .....
+* **Salvesta kaart pildina** button is named just **Salvesta kaart**
+* For example, if I chose map for Saaremaa, it shows data for some other parishes too that are not located in Saaremaa [Screenshot 1](http://puu.sh/sorga/bbf51efe8b.png) 
+* Functionality for presenting the search results on a map in its default percent view is present, but we doesn't understand what it is showing exactly right now. At the moment it’s under the button **Zhanri kohta**, that’s clear, but it calculates percent wrong. Legend is understandable (not percents, but in scale 0 to 1). The most of parishes in the selected county is showed as 1. [Screenshot 2](http://puu.sh/sorUM/f139879fec.png)
