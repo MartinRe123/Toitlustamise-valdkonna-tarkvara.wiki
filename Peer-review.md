@@ -11,7 +11,9 @@ We pulled the code from the source code repository, built it and analyzed the so
 ### Installation test
 
 We listed the problems we faced when installing the project and proposed solutions to ease the installation.
-* ...
+* When installing DOCKER (Win 10), the link for the DOCKER engine execution file was given, but the installation couldn’t be completed as it required the DOCKER toolbox.
+
+Solution: add a link of the DOCKER toolbox installation page and describe that it might be necessary to install the toolbox variant instead of the ordinary DOCKER.
 * ....
 * .....
 
