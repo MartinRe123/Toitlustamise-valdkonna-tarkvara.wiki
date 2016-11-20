@@ -19,6 +19,7 @@ We listed the problems we faced when installing the project and proposed solutio
 
 We read the requirements of the project and checked the functionality of the application. 
 * The button **Kuva kaardil**  (according to _Use Case UC-1: Generating and viewing the map_) is actually **Näita kaardil** in the application.
-* **Salvesta kaart pildina** button is named just **Salvesta kaart**
 * For example, if I chose map for Saaremaa, it shows data for some other parishes too that are not located in Saaremaa [Screenshot 1](http://puu.sh/sorga/bbf51efe8b.png) 
-* Functionality for presenting the search results on a map in its default percent view is present, but we doesn't understand what it is showing exactly right now. At the moment it’s under the button **Zhanri kohta**, that’s clear, but it calculates percent wrong. Legend is understandable (not percents, but in scale 0 to 1). The most of parishes in the selected county is showed as 1. [Screenshot 2](http://puu.sh/sorUM/f139879fec.png)
+* Functionality for presenting the search results on a map in its default percent view is present, but we doesn't understand what it is showing exactly right now. At the moment **Näita protsentidena** is under the button **Zhanri kohta**, that’s clear, but it calculates percent wrong. Legend is understandable (not percents, but in scale 0 to 1). The most of parishes in the selected county is showed as 1. [Screenshot 2](http://puu.sh/sorUM/f139879fec.png)
+* No information about button **Zhanri kohta**. What it actually should be?
+* The UI mockups are not up to date right now.
