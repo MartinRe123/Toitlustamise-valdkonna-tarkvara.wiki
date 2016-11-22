@@ -41,9 +41,8 @@ To deploy the application we used XAMPP software.
 
 ![](https://i.gyazo.com/2b26bd634ae32512fee1e72faff7acd2.png)
 
-* Open new tab in your browser and go to the url ‘localhost’. It should open the application.
+* Open new tab in your browser and go to the url `localhost`. It opens the application.
 
-![](https://i.gyazo.com/a1b0cb45025ac58153d233a0e60e0da1.png)
 
 **For testing we have following users created (password and username are the same):**
 * administraator
