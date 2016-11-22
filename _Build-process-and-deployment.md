@@ -53,7 +53,7 @@ To deploy the application we used XAMPP software.
 * osakond3
 
 
-We also have a live demo [http://valgahaiglacatering.rf.gd/](http://valgahaiglacatering.rf.gd/)
+We also have a live demo [https://valgahaiglacatering.herokuapp.com/](https://valgahaiglacatering.herokuapp.com/)
 
 
 
