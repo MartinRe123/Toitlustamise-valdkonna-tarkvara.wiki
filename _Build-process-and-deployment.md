@@ -27,6 +27,7 @@ To deploy the application we used XAMPP software.
 
 ## Setting up the database and running the application:
 * Start Apache(1) and MySQL modules(2) in the XAMPP control panel. Wait for the modules to load.
+   * If the default XAMPP ports are already taken, change them to something else.
 * Select Admin(3) action from MySQL, it should open in a new tab in your browser.
 ![](https://i.gyazo.com/f10cad8c30f3617d92cd0b68cac48a59.png)
 * Select Andmebaasid/Databases(1). If there is already andmebaas named "test" present, then you have to delete it.
