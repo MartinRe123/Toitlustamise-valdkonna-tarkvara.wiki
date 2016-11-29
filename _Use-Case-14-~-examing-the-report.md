@@ -11,9 +11,8 @@
 1. The user clicks the "Raportid" button
 2. The user enters starting date and end date to filter out certain reports
 3. The user chooses a certain hospital section
-4. The user chooses a cretain day (Monday to Sunday)
-5. The user clicks the button "Otsi"
-6. The user can see a certain date interval of menus, diets and quantity of products used
+4. The user clicks the button "Otsi"
+5. The user can see a certain date interval of menus, diets and quantity of products used
 
 **Alternative scenario(s):**
 
