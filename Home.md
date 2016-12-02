@@ -7,8 +7,8 @@
 **Other deadlines**
 * Intermediate Demo Day (19 October)
 * Select a project to peer-review (12 November)
-* [Peer review](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/Peer-review)s due (21 November)
-* Peer-review responses due (5 December)
+* [Peer review](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/Peer-review) (21 November)
+* [Peer-review response](https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/Response-to-the-review) (5 December)
 * Final Demo Day (14 December)
 
 **Customer**
