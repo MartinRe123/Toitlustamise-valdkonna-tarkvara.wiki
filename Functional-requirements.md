@@ -89,6 +89,7 @@
 
 1. **The Kitchen worker should be able to create kitchen menus**
    * The menus should contain information about the foods that are served in kitchen at specific days
+   * NB! The Kitchen worker, and not the application, is responsible that kitchen menus are created at least one week before the orders are made.
    
    [**Use Case 9 - creating a menu**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case--9-~-creating-a-menu)
 
@@ -114,6 +115,7 @@
 1. **The Hospital Section worker should be able to make orders of meals from the kitchen**
    * The user chooses the most wanted meal by the patients of a certain hospital section
    * The user confirms the order by clicking the button "Saada tellimus"
+   * NB! The orders should be made each day before 05.00 (breakfast), 14.00 (lunch) and 18.00 (supper). Only the Hospital Section worker is responsible of the deadlines and not the application.
 
    [**Use Case 12 - making orders of meals**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-12-~-making-orders)
 
