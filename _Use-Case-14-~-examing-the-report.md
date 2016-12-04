@@ -12,16 +12,13 @@
 2. The user enters starting date and end date to filter out certain reports
 3. The user chooses a certain hospital section
 4. The user clicks the button "Otsi"
-5. The user can see a certain date interval of menus, diets and quantity of products used
+5. The user can see a certain date interval of menus and quantity of products used
 
 **Alternative scenario(s):**
 
-***a) An error in automatic table update has occurred***
-
-1. The user can see the report table, but the table isn't correct by data
-
-***b) A report of a certain date doesn't exist***
+***a) A report of a certain date doesn't exist***
 
 1. The user has clicked "Otsi" button, but the filtering didn't find any reports
+2. System displays a message, that no orders were found.
 
 **Related issue:** [View for reports] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/19)
