@@ -62,22 +62,11 @@
       * "Making orders/menus" detailed description 
       * "Entering a new menu" detailed description
       * "Reports" detailed description
-      * "Using the chat" description
       * Possible exceptions/errors and finding solutions
 
    [**Use Case 6 - reading the About page**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-6-~-reading-the-About-page)
 
    [**View**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_View-~-help-page)
-
-1. **The user is able to use the Chat option**
-   * The chat windows has two sections (compared as 1:5):
-      * larger field, where the sent and received messages are shown
-      * smaller field, where the message will be typed
-   * The chat window size is compared with the apllication's page size as 1:10
-
-   [**Use Case 7 - using the Chat option**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Use-Case-7-~-using-the-Chat-option)
-
-   [**View**] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_View-~-chat-page)
 
 1. **The user should be able to print out a report or multiple reports**
    * The user should be able to click the "Prindi" button
