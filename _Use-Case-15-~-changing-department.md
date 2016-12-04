@@ -1,6 +1,6 @@
 **Functional requirements covered:**
 
-15. 
+15. **Admin should be able to change department he/she is representing at the moment** 
 
 **Primary actor:** admin (Department by default is unnamed department (empty string)).
 
@@ -20,4 +20,4 @@
 1. This happens when there are no other user accounts in the system with departments.
 2. Administrator cannot change his/her department in that case.
 
-**Related issue:** [View for reports] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/19)
+**Related issue:** [View for reports] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_View-~-change-department-page)
