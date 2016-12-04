@@ -20,4 +20,8 @@
 1. This happens when there are no other user accounts in the system with departments.
 2. Administrator cannot change his/her department in that case.
 
+**Postconditions:**
+
+1. After success (main success scenario), user will be directed to home page.
+
 **Related issue:** [Changing department] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/68)
