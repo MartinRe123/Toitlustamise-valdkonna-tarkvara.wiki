@@ -22,8 +22,6 @@ We will test the application on tablet and PC.
 
 * All the pages on the application should load faster than 3 seconds. We will use https://tools.pingdom.com using the Stockholm location to test the speed for each page.
 
-* Chat messages should be received in less than 10 seconds. Meaning that if user A sends a message then user B should receive the message in less than 10 seconds. We will test it using 2 users and checking how long it takes for the message to arrive.
-
 * Application should be running 95% of the time. Other 5% remains for updates and maintenance.
 
 * Application should have atleast 75 Google pagespeed rating (https://developers.google.com/speed/). We will check that each page has atleast 75 rating.
