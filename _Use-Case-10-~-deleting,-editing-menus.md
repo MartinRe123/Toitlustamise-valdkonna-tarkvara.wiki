@@ -1,6 +1,6 @@
 **Functional requirements covered:**
 
-10. The Kitchen worker should be able to delete and edit menus
+10. The Kitchen worker should be able to delete and edit menus (If orders have been made for a menu and kitchen worker likes to delete/modify the menu, a notification will be displayed. Continuing the action will delete all the orders for that menu)
 
 **Primary actor:** application's user - Kitchen worker, Administrator
 
