@@ -21,4 +21,10 @@
 1. The user has clicked "Otsi" button, but the filtering didn't find any reports
 2. System displays a message, that no orders were found.
 
+**Postconditions:**
+
+1. After success (main success scenario), user will remain on the same page and all the information is displayed on the page.
+
+2. After failure (alternative scenario a), user will remain on the same page and can search again or leave the page.
+
 **Related issue:** [View for reports] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/19)
