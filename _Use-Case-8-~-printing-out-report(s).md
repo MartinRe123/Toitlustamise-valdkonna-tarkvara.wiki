@@ -24,6 +24,6 @@
 
 **Postconditions:**
 
-1. User stays on the same page during the filtering and printing process.
+1. User stays on the same page during the filtering process. Application will display a new window after user has clicked on "Prindi" button.
 
 **Related issue:** [Printing reports] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/64)
