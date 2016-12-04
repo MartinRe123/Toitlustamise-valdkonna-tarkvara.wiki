@@ -20,4 +20,4 @@
 1. This happens when there are no other user accounts in the system with departments.
 2. Administrator cannot change his/her department in that case.
 
-**Related issue:** [View for reports] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_View-~-change-department-page)
+**Related issue:** [View] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_View-~-change-department-page)
