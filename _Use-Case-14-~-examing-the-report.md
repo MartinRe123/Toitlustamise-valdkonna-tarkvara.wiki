@@ -9,7 +9,7 @@
 **Success scenario:** 
 
 1. The user clicks the "Raportid" button.
-2. The user enters starting date and end date to filter out certain reports.
+2. The user enters starting date (past dates are enabled including present date) and end date (depends on starting date: min value is past date and max value is present date) to filter out certain reports.
 3. The user chooses a certain hospital department (department will be added to the list if there is atleast one order by that department in database).
 4. The user clicks the button "Otsi".
 5. The user can see a certain date interval of menus and quantity of products used.
