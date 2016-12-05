@@ -11,7 +11,7 @@
 *User clicks on „Lisa uus menüü“ button
 * System will display a new form  with fields for breakfast, lunch and supper.
 * User selects date of the menu in „Kuupäev“ field (past dates are disabled).
-* User inserts food choises in food name box for „hommikusöök“, „lõunasöök“, „õhtusöök“ (breakfast, lunch, supper) and inserts info about what the food contains in a separate box near the food name box (each component with quantity on separate lines).
+* User inserts food choises in food name box for „hommikusöök“, „lõunasöök“, „õhtusöök“ (breakfast, lunch, supper) and inserts info about what the food contains in a separate box near the food name box (each component with quantity on separate lines with following format: <name (characters only)> <quantity (decimals with comma ",")> <unit (kg or l)>).
 * User clicks on button (button with +) near the last inserted food under breakfast/lunch/supper.
 * New fields (food name and info) appear under the last inserted food.
 * User inserts another food name and info in newly created fields.
