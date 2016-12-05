@@ -25,6 +25,6 @@
 * Pages not fully translated - [Issue #42] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/42)
 
 
-**Live demo: (We recommend to use localhost for testing, live demo server may throw php errors (database connection related) which are not directly caused by our project)** [https://valgahaiglacatering.herokuapp.com](https://valgahaiglacatering.herokuapp.com)
+**Live demo: [https://valgahaiglacatering.herokuapp.com](https://valgahaiglacatering.herokuapp.com)
 
 **3nd iteration** [Release notes] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/wiki/_Release-notes-for-3rd-iteration)
