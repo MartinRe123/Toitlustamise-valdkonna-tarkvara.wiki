@@ -8,9 +8,9 @@
 
 **Success scenario:** 
 
-1. User clicks the "Vaheta osakonda" button.
+1. User clicks the "Vaheta osakonda" button on sidebar.
 2. User selects a new department from dropdown menu.
-3. User clicks on Vaheta button.
+3. User clicks on "Vaheta" button.
 
 
 **Alternative scenario(s):**
