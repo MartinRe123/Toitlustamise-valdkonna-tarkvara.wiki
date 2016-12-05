@@ -37,7 +37,7 @@ To deploy the application we used XAMPP software.
 
 ![](https://i.gyazo.com/28585b6c6ef75f12711eb9383758926d.png)
 
-* Into the SQL copy and paste(1) the code that can be found here [http://pastebin.com/iBSeJgPH](http://pastebin.com/iBSeJgPH). Then press Mine/Go(2). Previous SQL codes can be found at the bottom of this wiki page.
+* Into the SQL copy and paste(1) the code that can be found here [http://pastebin.com/gZCSmTk4](http://pastebin.com/gZCSmTk4). Then press Mine/Go(2). Previous SQL codes can be found at the bottom of this wiki page.
 
 
 ![](https://i.gyazo.com/2b26bd634ae32512fee1e72faff7acd2.png)
@@ -60,5 +60,6 @@ We also have a live demo [https://valgahaiglacatering.herokuapp.com/](https://va
 
 ## Previous SQL codes:
 Iteration 2: [http://pastebin.com/DuqNgKbW](http://pastebin.com/DuqNgKbW)
+Iteration 3: [http://pastebin.com/iBSeJgPH](http://pastebin.com/iBSeJgPH)
 
 
