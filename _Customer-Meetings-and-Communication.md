@@ -43,6 +43,15 @@
 **Conclusion**
 * Asked feedback about the existing application. Received an answer that our current developing direction is absolutely correct.
 
+# 6th Communication by E-mail (26.11.16)
+
+**Participants:** Customer, Martin
+
+**Time:** 22:37
+
+**Conclusion**
+* Discussion about the deadlines of ordering menus and a solution if a machine used in kitchen might be broken. 
+
 # 1st Meeting (05.09.16)
 
 **Participants:** Customer, Customer's colleague, Martin
