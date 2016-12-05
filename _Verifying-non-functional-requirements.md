@@ -1,6 +1,5 @@
 ## Requirements we verified
 
-### Performance
 
 * The application should have 100% of the functionalities with the most common window sizes:
    1. 1920x1080 (pixels)
