@@ -39,12 +39,20 @@
 
 2. User clicks on "Salvesta menüü" button.
 
-3. System notifies that menu for the selected date has already been created. 
+3. System notifies user that menu for the selected date has already been created. 
+
+***d) Mistake in ingredients***
+
+1. User inserts all the necessary information to the menu form.
+
+2. User clicks on "Salvesta menüü" button.
+
+3. System notifies user that ingredients are not written in correct format.
 
 **Postconditions:**
 
 a) After success (main success scenario, alternative scenario b), user will be directed to "Menüüd ja tellimused" page.
 
-b) After failure (alternative scenarios a and c), user will remain on the same page and can fix mistakes.
+b) After failure (alternative scenarios a, c and d), user will remain on the same page and can fix mistakes.
 
 **Related issue:** [System to create kitchen menus] (https://github.com/MartinRe123/Toitlustamise-valdkonna-tarkvara/issues/17)
